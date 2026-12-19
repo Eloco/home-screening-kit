@@ -1,0 +1,23 @@
+name: validate
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install --disable-pip-version-check pyyaml
+      - name: 校验 CSV 结构与枚举
+        run: python scripts/validate.py
+      - name: 校验多语言覆盖率
+        run: python scripts/i18n_check.py
+      - name: 生成计划（样例档案，冒烟测试）
+        run: python scripts/plan.py profiles/example-subject.yml -o /tmp/plan.md && test -s /tmp/plan.md

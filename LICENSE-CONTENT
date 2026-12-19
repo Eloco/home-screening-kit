@@ -1,0 +1,40 @@
+# 数据与文字部分（Content License）
+
+本仓库的**数据表、规则、译文、文档与生成的站点**采用
+**知识共享 署名-非商业性使用-相同方式共享 4.0 国际许可协议（CC BY-NC-SA 4.0）**。
+
+This work — the data tables (`data/*.csv`), rules (`rules/*.yaml`), translations
+(`i18n/*.yml`), documentation (`docs/`, `README*`, `AGENTS.md`, `DISCLAIMER.md`)
+and the generated site — is licensed under a
+**Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License**.
+
+许可全文 / Full legal code: <https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode>
+人类可读摘要 / Human-readable summary: <https://creativecommons.org/licenses/by-nc-sa/4.0/>
+
+## 你被允许 / You may
+
+- 复制、分发、转载本仓库的内容；
+- 修改、再混合、基于它创作（包括翻译成其他语言）；
+- 用于个人、教学、研究、公益科普。
+
+## 你被要求 / You must
+
+- **署名**：注明来源 `Eloco/home-screening-kit` 与许可名称，并说明是否做过修改；
+- **非商业**：不得用于商业目的。转售、付费课程、带有商品导流或广告变现的再利用均不被本许可允许；
+- **相同方式共享**：修改后的作品必须沿用 CC BY-NC-SA 4.0 发布。
+
+## 你被禁止 / You must not
+
+- **移除或改写免责声明**。`DISCLAIMER.md` 与站点每页页脚的“不是医疗器械，不构成医疗建议”
+  属于内容的组成部分，任何再利用都必须原样保留；
+- 用本仓库的名义作出任何医疗承诺、诊疗建议或“保证准确”的表述。
+
+## 代码部分
+
+`scripts/`、`.github/` 下的源代码采用 **MIT 许可**，见 `LICENSE`。
+
+## 注意
+
+CC 许可不授予商标权，也不对第三方内容授权。各 `data/*.csv` 中的 `source_url`
+指向第三方论文、统计公报与指南，其版权归属原发布方；本仓库只做转述与索引，
+转载具体数据时应同时遵守原始来源的使用条款。

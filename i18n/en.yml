@@ -1,0 +1,272 @@
+meta:
+  language: "en"
+  source_language: "zh-CN"
+  updated: "2026-12-18"
+  policy: "只翻译标题类字段与结论性短句；长 note 保留中文原文，避免为凑覆盖率而降低准确度。未翻译项由 scripts/i18n_check.py 报出。"
+
+kits:
+  urine-dip-10:
+    name: "10-parameter urine dipstick"
+    analyte: "leukocyte esterase, occult blood, protein, glucose, ketones, bilirubin, nitrite, pH, specific gravity, urobilinogen"
+  fit-1:
+    name: "Faecal immunochemical test (FIT) self-collection kit"
+    analyte: "human haemoglobin"
+  hp-sat:
+    name: "H. pylori stool antigen self-test"
+    analyte: "H. pylori antigen"
+  hpv-self:
+    name: "Self-collected vaginal HPV test (PCR)"
+    analyte: "high-risk HPV DNA"
+  ua-meter:
+    name: "Uric acid meter with strips"
+    analyte: "blood uric acid"
+  glu-strip:
+    name: "Blood glucose meter with strips"
+    analyte: "glucose"
+  lipid-meter:
+    name: "Dry-chemistry lipid meter with strips"
+    analyte: "total cholesterol, triglycerides, HDL (LDL is usually calculated)"
+  hba1c-dbs:
+    name: "Dried blood spot mail-in panel"
+    analyte: "HbA1c (the same study also covered creatinine, LDL, HDL and total cholesterol)"
+  resp-antigen:
+    name: "Respiratory antigen self-test (influenza A/B, SARS-CoV-2, M. pneumoniae)"
+    analyte: "viral and mycoplasma antigen"
+
+devices:
+  bp-arm:
+    name: "Upper-arm electronic blood pressure monitor"
+    measures: "blood pressure, pulse rate"
+  bp-watch:
+    name: "Wrist blood pressure watch (HUAWEI WATCH D2)"
+    measures: "blood pressure, ECG, SpO2"
+  watch-ecg:
+    name: "Smartwatch ECG/PPG rhythm notification"
+    measures: "heart rhythm (AFib notification)"
+  spo2-clip:
+    name: "Fingertip pulse oximeter"
+    measures: "SpO2, pulse rate"
+  scale-bia:
+    name: "Bioimpedance body scale"
+    measures: "weight, BMI (body fat is an estimate)"
+  peak-flow:
+    name: "Peak flow meter (PEF)"
+    measures: "peak expiratory flow"
+
+analytes:
+  bp:
+    home_option: "Upper-arm electronic monitor; wrist BP watch"
+    category: "Blood pressure"
+  glucose:
+    home_option: "Fingertip glucose meter; dried blood spot HbA1c"
+    category: "Glucose metabolism"
+  lipid:
+    home_option: "Dry-chemistry lipid meter (trend); dried blood spot panel"
+    category: "Blood lipids"
+  uric-acid:
+    home_option: "Uric acid meter with strips"
+    category: "Purine metabolism"
+  urinalysis:
+    home_option: "10-parameter dipstick"
+    category: "Urinalysis"
+  fit:
+    home_option: "Self-collection kit"
+    category: "Gastrointestinal bleeding"
+  hpylori:
+    home_option: "Stool antigen self-test"
+    category: "Infection"
+  hpv:
+    home_option: "Self-collected vaginal sample, PCR"
+    category: "Cancer screening"
+  liver:
+    home_option: "No approved home test"
+    category: "Liver function"
+  kidney:
+    home_option: "None"
+    category: "Kidney function"
+  cbc:
+    home_option: "Haemoglobin-only home meter"
+    category: "Haematology"
+  thyroid:
+    home_option: "None"
+    category: "Endocrine"
+  electrolyte:
+    home_option: "None"
+    category: "Electrolytes"
+  tumor-marker:
+    home_option: "None, and not recommended for healthy adults"
+    category: "Tumour markers"
+  imaging:
+    home_option: "None"
+    category: "Imaging and endoscopy"
+  rhythm:
+    home_option: "Smartwatch ECG/PPG notification"
+    category: "Heart rhythm"
+  spo2:
+    home_option: "Fingertip pulse oximeter"
+    category: "Oxygenation"
+  body:
+    home_option: "Bioimpedance scale plus tape measure"
+    category: "Body composition"
+
+cancer_early:
+  lung:
+    cancer: "Lung cancer"
+    home_early_path: "None (no usable self-test marker)"
+    institutional_path: "Low-dose chest CT for smokers and high-risk groups"
+  colorectal:
+    cancer: "Colorectal cancer"
+    home_early_path: "Annual FIT"
+    institutional_path: "Colonoscopy after a positive FIT"
+  thyroid:
+    cancer: "Thyroid cancer"
+    home_early_path: "Screening not advised"
+    institutional_path: "Ultrasound only for existing nodules or symptoms"
+  liver:
+    cancer: "Liver cancer"
+    home_early_path: "None (AFP needs venous blood)"
+    institutional_path: "Abdominal ultrasound plus AFP every 6 months for HBV/HCV carriers"
+  stomach:
+    cancer: "Stomach cancer"
+    home_early_path: "H. pylori stool antigen (covers one causal step only)"
+    institutional_path: "Gastroscopy in high-incidence areas and for family history"
+  breast-female:
+    cancer: "Female breast cancer"
+    home_early_path: "None (self-examination does not reduce mortality)"
+    institutional_path: "Ultrasound plus mammography"
+  esophagus:
+    cancer: "Oesophageal cancer"
+    home_early_path: "None"
+    institutional_path: "Gastroscopy in high-incidence areas"
+  cervical:
+    cancer: "Cervical cancer"
+    home_early_path: "Self-collected vaginal HPV (PCR)"
+    institutional_path: "Colposcopy after a positive result"
+  prostate:
+    cancer: "Prostate cancer"
+    home_early_path: "None (PSA needs venous blood)"
+    institutional_path: "PSA, decided together with a clinician"
+  pancreas:
+    cancer: "Pancreatic cancer"
+    home_early_path: "None"
+    institutional_path: "No effective population screening"
+  brain:
+    cancer: "Brain tumour"
+    home_early_path: "None"
+    institutional_path: "No screening; symptom-driven diagnosis"
+  bladder:
+    cancer: "Bladder cancer"
+    home_early_path: "Urine dipstick for occult blood (non-specific, hint only)"
+    institutional_path: "Cystoscopy plus urine cytology"
+
+rules:
+  r-bp-baseline:
+    title: "Home blood pressure baseline"
+  r-metabolic-panel:
+    title: "Annual minimal-invasion metabolic panel"
+  r-lipid-selfmeter:
+    title: "Dry-chemistry lipid meter (trend only)"
+  r-uric-acid:
+    title: "Blood uric acid"
+  r-fit:
+    title: "Faecal immunochemical test"
+  r-hp-screen:
+    title: "H. pylori screen (once)"
+  r-hpv-self:
+    title: "Cervical screening by self-collected HPV"
+  r-urine-dip:
+    title: "Quarterly urine dipstick"
+  r-rhythm-watch:
+    title: "Smartwatch rhythm notification"
+  r-body-trend:
+    title: "Weight and waist circumference"
+
+hospital_only:
+  h-ldct:
+    title: "Low-dose chest CT"
+  h-colonoscopy:
+    title: "Colonoscopy (at least once)"
+  h-liver-us:
+    title: "Liver ultrasound plus AFP"
+
+chronic:
+  hf:
+    condition: "Heart failure"
+    home_signal: "Daily weight, resting heart rate, self-rated breathlessness and oedema"
+    warn_threshold: ">=2 kg gain in 3 days, or >=2.5 kg in a week"
+  htn:
+    condition: "Hypertension"
+    home_signal: "Home blood pressure"
+    warn_threshold: "7-day mean >=135/85 mmHg"
+  t2dm:
+    condition: "Type 2 diabetes"
+    home_signal: "HbA1c, fasting glucose, weight, waist circumference"
+    warn_threshold: "HbA1c >=7.0%, fasting glucose >=7.0 mmol/L, or <3.9 mmol/L"
+  ckd:
+    condition: "Chronic kidney disease"
+    home_signal: "Blood pressure, urine protein, weight, oedema"
+    warn_threshold: "Proteinuria on 2 consecutive tests, BP >=135/85, or +2 kg in a week"
+  copd:
+    condition: "COPD"
+    home_signal: "Peak expiratory flow, SpO2, symptom score"
+    warn_threshold: "PEF >=20% below baseline, resting SpO2 <90%, or increased or purulent sputum"
+  af:
+    condition: "Atrial fibrillation"
+    home_signal: "Rhythm (irregularity notification)"
+    warn_threshold: "AFib notification, or resting heart rate persistently >110"
+  chd:
+    condition: "Coronary heart disease"
+    home_signal: "Blood pressure, resting heart rate, weight, exercise tolerance"
+    warn_threshold: "Systolic <90 mmHg; resting HR >100 or <50; falling exercise tolerance"
+  gout:
+    condition: "Gout / hyperuricaemia"
+    home_signal: "Blood uric acid"
+    warn_threshold: "Uric acid >540 umol/L, or an acute joint flare"
+  hypothyroid:
+    condition: "Hypothyroidism"
+    home_signal: "Resting heart rate, weight, symptoms"
+    warn_threshold: "Resting HR persistently <50, or +2 kg in a month with fatigue and cold intolerance"
+  cirrhosis:
+    condition: "Cirrhosis"
+    home_signal: "Weight, abdominal girth, urine output, mental status"
+    warn_threshold: "+2 kg in 3 days, +3 cm girth in a week, or new drowsiness or behaviour change"
+  depression:
+    condition: "Depression / anxiety"
+    home_signal: "Standardised self-rating scales"
+    warn_threshold: "PHQ-9 >=10, or any non-zero answer to item 9"
+  osa:
+    condition: "Sleep apnoea"
+    home_signal: "Nocturnal SpO2, respiratory rate, snoring and awakenings"
+    warn_threshold: "Recurrent SpO2 <90%, or >=3 awakenings per week"
+  ibd:
+    condition: "Inflammatory bowel disease"
+    home_signal: "Stool frequency, blood in stool, weight"
+    warn_threshold: "Stool frequency +50% over baseline, visible blood, or >5% weight loss in a month"
+
+chronic_rules:
+  c-hf-weight:
+    title: "Heart failure: daily weight"
+  c-htn-home-bp:
+    title: "Hypertension: home blood pressure"
+  c-t2dm-a1c:
+    title: "Type 2 diabetes: HbA1c and hypoglycaemia"
+  c-ckd-protein:
+    title: "CKD: proteinuria and volume status"
+  c-copd-pef:
+    title: "COPD: peak flow and SpO2"
+  c-af-rhythm:
+    title: "AFib: rhythm and heart rate"
+  c-chd-vitals:
+    title: "CHD: blood pressure, rate and tolerance"
+  c-gout-ua:
+    title: "Gout: blood uric acid"
+  c-hypothyroid-rate:
+    title: "Hypothyroidism: heart rate and weight"
+  c-cirrhosis-volume:
+    title: "Cirrhosis: weight, girth and alertness"
+  c-depression-phq9:
+    title: "Depression and anxiety: PHQ-9 and GAD-7"
+  c-osa-nocturnal:
+    title: "Sleep apnoea: nocturnal SpO2"
+  c-ibd-activity:
+    title: "IBD: stool pattern and weight"

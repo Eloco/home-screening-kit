@@ -1,0 +1,61 @@
+repo:
+  name: "home-screening-kit"
+  url: "https://github.com/Eloco/home-screening-kit"
+  visibility: "public"
+  type: "research-data"
+  status: "prototype"
+  reviewed_at: "2026-12-18"
+
+audience:
+  primary: ["本人"]
+  secondary: ["同一 household 的成年人"]
+  intended_use:
+    - "在不去医院的前提下，用可购买的试纸与可复用设备覆盖尽可能多的常规体检项目"
+    - "把必须去医院的少数项目显式排出来，而不是含糊地建议体检"
+
+disclosure:
+  public_allowed:
+    - "公开统计数据（发病率、死亡率、死因构成、院感率）及其原始链接"
+    - "指南阈值与验证研究的结论要点"
+    - "器材品类、价格带与已知误差"
+  never_disclose:
+    - "个人档案与自测记录"
+    - "任何令牌、账号、内网地址"
+  external_dependencies: []
+  data_classification: "public-statistics-only"
+  approved_public_description: "居家可购检测器材与判读规则的索引仓；数据来自公开统计与已发表研究，非医疗器械建议。"
+
+evidence:
+  entry_points: ["data/*.csv", "rules/screening.yaml", "scripts/plan.py"]
+  docs: ["README.md", "DISCLAIMER.md", "docs/open-source-prior-art.md"]
+  tests_and_ci: [".github/workflows/validate.yml", ".github/workflows/link-check.yml"]
+  deployment: ["无站点；网站与公开数据端点均未建立"]
+  license: "MIT (code) + CC BY-NC-SA 4.0 (data, prose, site)"
+
+claims:
+  verified_capabilities:
+    - "validate.py 对四张 CSV 做结构、枚举、编号唯一性与空来源原因校验"
+    - "check_links.py 巡检所有 url/_url 列并回写 data/links.csv"
+    - "plan.py 依据个人档案与规则生成排期计划"
+  unverified_or_planned:
+    - "价格带区间未逐项核价"
+    - "未做中文体检单 OCR 接入"
+  known_limits:
+    - "只覆盖可在境内个人购买的品类，境外产品未纳入"
+    - "证据多来自单中心或小样本研究，条目中已注明"
+
+risks:
+  data_and_license:
+    - "引用文献多为开放获取，个别为厂商说明书；本仓库只转述并链接原文，不转载全文"
+    - "代码 MIT、内容 CC BY-NC-SA 4.0 双许可；再利用须保留免责声明"
+  security_and_privacy:
+    - "profiles/example-subject.yml 为虚构档案，不含真实个人信息；仓库已于 2026-12-18 转公开"
+  reliability_and_operations:
+    - "链接巡检受反爬影响，403/429 记 warn 而非 fail"
+  wording_and_reputation:
+    - "不得表述为诊断、筛查方案或医疗建议；不得暗示准确率保证"
+
+writing:
+  preferred_language: "zh-CN"
+  tone: "plain, evidence-based, no unsupported claims"
+  sensitive_topics: ["医疗建议边界", "过度诊断", "价格时效性"]

@@ -1,0 +1,249 @@
+meta:
+  version: "0.1.0"
+  updated: "2026-12-18"
+  scope: "居家可完成的检测与判读规则；不包含诊断结论"
+  not_medical_advice: true
+  priority_basis: "按中国死因构成（循环 45%、肿瘤 24%、呼吸 10%、代谢 9%、损伤 4%）与癌种致死贡献排序"
+  price_policy: "price_band 为量级区间，除 price_verified 为 true 的条目外均未逐项核价"
+
+rules:
+  - id: r-bp-baseline
+    priority: 1
+    domain: "循环"
+    title: "家庭血压基线"
+    when:
+      age_min: 18
+    do: "上臂式电子血压计连测 7 天，早晚各 1 次、每次 2 遍，取全部读数平均值"
+    device: "bp-arm"
+    threshold:
+      metric: "家庭血压"
+      normal: "<135/85 mmHg"
+      abnormal: ">=135/85 mmHg"
+    escalate_if: "7 天均值 >=135/85，或出现胸痛、活动后气促、单侧肢体无力"
+    cadence: "健康人群每年 1 轮；有家族史或既往偏高者每 3 个月 1 轮"
+    tier: "A"
+    evidence: "https://hbp-office.nccd.org.cn/files/%E5%9B%BD%E5%AE%B6%E5%9F%BA%E5%B1%82%E9%AB%98%E8%A1%80%E5%8E%8B%E9%98%B2%E6%B2%BB%E7%AE%A1%E7%90%86%E6%8C%87%E5%8D%972025%E7%89%88.pdf"
+
+  - id: r-metabolic-panel
+    priority: 2
+    domain: "代谢"
+    title: "血脂、HbA1c、肝肾功的年度最小侵入组合"
+    when:
+      age_min: 30
+    do: "一次指尖血干片寄检，或一次上门静脉采血；项目取血脂四项、HbA1c、空腹血糖"
+    device: "hba1c-dbs"
+    threshold:
+      metric: "LDL-C / HbA1c / 空腹血糖"
+      normal: "LDL-C<3.4 mmol/L；HbA1c<5.7%；空腹血糖<6.1 mmol/L"
+      abnormal: "任一超阈值"
+    escalate_if: "HbA1c>=6.5% 或空腹血糖>=7.0 mmol/L；LDL-C>=4.9 mmol/L"
+    cadence: "每年 1 次，建议固定在同一月份以便纵向比较"
+    tier: "A"
+    evidence: "https://onlinelibrary.wiley.com/doi/10.1111/jdi.70359"
+    note: "血脂需空腹 8–14 小时；HbA1c 不受进食影响。肝功肾功类指标只能走静脉血路线。"
+
+  - id: r-lipid-selfmeter
+    priority: 9
+    domain: "代谢"
+    title: "干式血脂仪（仅看趋势）"
+    when:
+      age_min: 30
+      has_any: ["hyperlipidemia_history"]
+    do: "固定同一台仪器、同一时间段测量，只看方向不看绝对值"
+    device: "lipid-meter"
+    threshold:
+      metric: "相对变化"
+      normal: "连续 3 次同向变化才认为有意义"
+      abnormal: "-"
+    escalate_if: "与寄检结果方向相反，以寄检为准"
+    cadence: "每 2–3 个月"
+    tier: "B"
+    evidence: "https://journals.sagepub.com/doi/10.1177/0004563221992393"
+    note: "市售产品 MARD 6%–20%，LDL 多为计算值；不能替代静脉血脂。"
+
+  - id: r-uric-acid
+    priority: 3
+    domain: "代谢"
+    title: "血尿酸"
+    when:
+      age_min: 25
+      has_any: ["gout_history", "hyperuricemia_history", "male"]
+    do: "尿酸仪 + 试纸，晨起空腹指尖血"
+    device: "ua-meter"
+    threshold:
+      metric: "血尿酸"
+      normal: "男性 <420 μmol/L；女性 <360 μmol/L"
+      abnormal: ">=420 / >=360 μmol/L"
+    escalate_if: ">=540 μmol/L，或出现关节红肿热痛"
+    cadence: "每 6 个月；有痛风史者每 3 个月"
+    tier: "A"
+    evidence: "https://lcxy.whuhzzs.com/data/article/lcxy/preview/pdf/lcxyxzz-39-6-476.pdf"
+
+  - id: r-fit
+    priority: 4
+    domain: "肿瘤"
+    title: "便隐血免疫法（FIT）"
+    when:
+      age_min: 40
+    do: "自采盒取样后寄回，按说明书单次采样"
+    device: "fit-1"
+    threshold:
+      metric: "粪便血红蛋白"
+      normal: "阴性"
+      abnormal: "阳性"
+    escalate_if: "阳性即安排肠镜，不重复自测"
+    cadence: "每年 1 次"
+    tier: "A"
+    evidence: "https://www.nhc.gov.cn/ylyjs/gzdt/202408/42f43b5f0c4c4ebe90c78ee127959b92.shtml"
+    note: "阳性预测值约 2.2%，阳性不等于癌，但必须做肠镜。"
+
+  - id: r-hp-screen
+    priority: 6
+    domain: "感染"
+    title: "幽门螺杆菌初筛（一次性）"
+    when:
+      age_min: 30
+      has_any: ["dyspepsia", "family_history_gastric_cancer"]
+    do: "粪便抗原自测，一次即可"
+    device: "hp-sat"
+    threshold:
+      metric: "Hp 抗原"
+      normal: "阴性"
+      abnormal: "阳性"
+    escalate_if: "阳性且有症状，转消化科评估根除方案"
+    cadence: "一生 1 次；根除后复查必须回医院"
+    tier: "A"
+    evidence: "https://xuebao.jlu.edu.cn/yxb/CN/article/downloadArticleFile.do?attachType=PDF&id=5232"
+
+  - id: r-hpv-self
+    priority: 5
+    domain: "肿瘤"
+    title: "宫颈癌筛查（自采样 HPV）"
+    when:
+      sex: "female"
+      age_min: 25
+      age_max: 64
+    do: "阴道自采样，PCR 法高危型 HPV 检测"
+    device: "hpv-self"
+    threshold:
+      metric: "HR-HPV"
+      normal: "阴性"
+      abnormal: "16/18 型阳性或其他高危型阳性"
+    escalate_if: "16/18 阳性直接阴道镜；其他高危型阳性按医嘱分流"
+    cadence: "阴性者每 3 年 1 次"
+    tier: "A"
+    evidence: "http://hncis.wsjkw.henan.gov.cn/fuke/upload/files/2024/12/3747e0d2b7ee975d.pdf"
+    note: "必须是 PCR 法；信号放大法不等效。"
+
+  - id: r-urine-dip
+    priority: 7
+    domain: "肾脏与尿路"
+    title: "尿常规 10 项（季度）"
+    when:
+      age_min: 18
+    do: "晨尿中段，10 项试纸"
+    device: "urine-dip-10"
+    threshold:
+      metric: "蛋白 / 隐血 / 白细胞酯酶 / 亚硝酸盐"
+      normal: "全部阴性"
+      abnormal: "任一阳性"
+    escalate_if: "蛋白持续阳性 2 次，或隐血+白细胞同时阳性"
+    cadence: "每 3 个月"
+    tier: "B"
+    evidence: "https://pmc.ncbi.nlm.nih.gov/articles/PMC6595368/pdf/JCLA-33-e22870.pdf"
+    note: "阴性预测值 94%–96%，阳性预测值仅 64%–78%。"
+
+  - id: r-rhythm-watch
+    priority: 8
+    domain: "循环"
+    title: "手表心律提示"
+    when:
+      age_min: 35
+    do: "开启不规则心律提示，收到提示后当场测一次 ECG 并留存截图"
+    device: "watch-ecg"
+    threshold:
+      metric: "房颤提示"
+      normal: "无提示"
+      abnormal: "出现提示"
+    escalate_if: "出现提示即做 12 导联心电图或动态心电"
+    cadence: "持续被动监测"
+    tier: "B"
+    evidence: "https://pmc.ncbi.nlm.nih.gov/articles/PMC12823594/pdf/41746_2025_Article_2238.pdf"
+
+  - id: r-body-trend
+    priority: 10
+    domain: "体格"
+    title: "体重、腰围"
+    when:
+      age_min: 18
+    do: "固定时段称重；软尺量腰围（脐上水平）"
+    device: "scale-bia"
+    threshold:
+      metric: "腰围"
+      normal: "男性<90 cm；女性<85 cm"
+      abnormal: "超过阈值"
+    escalate_if: "6 个月内非刻意体重下降 >5%"
+    cadence: "每月 1 次"
+    tier: "A"
+    evidence: "https://wjw.beijing.gov.cn/bmfw_20143/jkzs/jbzs/202604/t20260415_4583367.html"
+    note: "体脂率为估算值，腰围更可靠。"
+
+# 以下规则不可居家完成，列在这里是为了让计划把“必须去医院”的部分显式排出来
+hospital_only:
+  - id: h-ldct
+    priority: 1
+    title: "低剂量胸部 CT"
+    when:
+      age_min: 50
+      has_any: ["current_smoker", "former_smoker", "family_history_lung_cancer"]
+    do: "低剂量胸部 CT"
+    cadence: "每 2 年"
+    why_not_home: "影像学无居家替代"
+    evidence: "https://www.nhc.gov.cn/ylyjs/gzdt/202408/42f43b5f0c4c4ebe90c78ee127959b92.shtml"
+
+  - id: h-colonoscopy
+    priority: 2
+    title: "结肠镜（一生至少一次）"
+    when:
+      age_min: 40
+      age_max: 75
+    do: "结肠镜，无异常则 5–10 年复查"
+    cadence: "每 5–10 年"
+    why_not_home: "内镜可同时切除息肉，不可替代"
+    evidence: "https://www.nhc.gov.cn/ylyjs/gzdt/202408/42f43b5f0c4c4ebe90c78ee127959b92.shtml"
+
+  - id: h-liver-us
+    priority: 3
+    title: "肝脏超声 + AFP"
+    when:
+      has_any: ["hbv_carrier", "hcv_history", "cirrhosis"]
+    do: "腹部超声 + 甲胎蛋白"
+    cadence: "每 6 个月"
+    why_not_home: "影像学无居家替代"
+    evidence: ""
+
+stop_rules:
+  - "不明原因体重下降超过 5%"
+  - "持续两周以上发热或夜间盗汗"
+  - "大便习惯改变或便血"
+  - "无痛性肉眼血尿"
+  - "摸到质硬、固定的肿块"
+  - "静息胸痛或活动后明显气促"
+  - "单侧肢体无力、言语含糊、口角歪斜"
+  - "血压 7 天均值 >=135/85 且伴头痛、心悸、视物模糊"
+  - "自测出现与症状明显不符的结果，且重复 2 次一致"
+
+excluded:
+  - id: x-tumor-marker
+    item: "健康人群肿瘤标志物套餐"
+    reason: "假阳性高，阳性后往往引出更多侵入性检查"
+  - id: x-thyroid-us
+    item: "无症状人群甲状腺超声筛查"
+    reason: "城市女性甲状腺癌病例约 83% 归因于过度诊断"
+    evidence: "https://www.thelancet.com/pdfs/journals/landia/PIIS2213-8587(21)00083-8.pdf"
+  - id: x-petct
+    item: "PET-CT 全身筛查"
+    reason: "辐射剂量与假阳性代价均高，无健康人群证据"
+  - id: x-gene-panel
+    item: "消费级基因易感套餐"
+    reason: "多数变异位点对个体风险解释力有限"

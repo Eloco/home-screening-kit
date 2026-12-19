@@ -1,0 +1,43 @@
+# 个人档案样例：复制成 profiles/<你的名字>.yml 后修改。
+# 真实个人健康数据不要提交到公开仓库；如需提交，只用一个假名并删掉可识别字段。
+subject:
+  label: "example"
+  age: 38
+  sex: "male"          # male | female
+  height_cm: 175
+  weight_kg: 72
+  region: "CN"
+  # flags 用于匹配规则里的 has_any；只写规则认识的键
+  flags:
+    - male
+    - hyperlipidemia_history
+  # 已确诊的慢性病；对应 rules/chronic.yaml 里的 condition 字段
+  conditions: []
+  conditions_vocabulary:
+    - hf          # 心力衰竭
+    - htn         # 高血压
+    - t2dm        # 2 型糖尿病
+    - ckd         # 慢性肾脏病
+    - copd        # 慢阻肺
+    - af          # 心房颤动
+    - chd         # 冠心病
+    - gout        # 痛风/高尿酸
+    - hypothyroid # 甲状腺功能减退
+    - cirrhosis   # 肝硬化
+    - depression  # 抑郁/焦虑
+    - osa         # 睡眠呼吸暂停
+    - ibd         # 炎症性肠病
+  flags_vocabulary:
+    - male
+    - current_smoker
+    - former_smoker
+    - family_history_lung_cancer
+    - family_history_gastric_cancer
+    - family_history_hypertension
+    - hyperlipidemia_history
+    - hyperuricemia_history
+    - gout_history
+    - dyspepsia
+    - hbv_carrier
+    - hcv_history
+    - cirrhosis

@@ -1,0 +1,9 @@
+id,cancer_cn,cancer_en,new_cases,deaths,share_new_pct,share_death_pct,home_tier,source_url,source_kind,period,note
+lung,肺癌,Lung,2480675,1817469,12.4,18.7,C,https://acsjournals.onlinelibrary.wiley.com/doi/full/10.3322/caac.21834,primary-study,2022,全球新发与死亡双第一；居家无可用标志物
+breast-female,女性乳腺癌,Female breast,2308897,665684,11.6,6.9,C,https://acsjournals.onlinelibrary.wiley.com/doi/full/10.3322/caac.21834,primary-study,2022,女性首位；居家无早筛路径（钼靶与超声依赖机构）
+colorectal,结直肠癌,Colorectum,1926118,903859,9.6,9.3,A,https://acsjournals.onlinelibrary.wiley.com/doi/full/10.3322/caac.21834,primary-study,2022,FIT 有居家证据；阳性后仍需肠镜
+prostate,前列腺癌,Prostate,1466680,396792,7.3,4.1,C,https://acsjournals.onlinelibrary.wiley.com/doi/full/10.3322/caac.21834,primary-study,2022,PSA 需实验室与解读，居家不成立
+stomach,胃癌,Stomach,968350,659853,4.9,6.8,B,https://acsjournals.onlinelibrary.wiley.com/doi/full/10.3322/caac.21834,primary-study,2022,仅 Hp 环节可居家；恶变环节需胃镜
+liver,肝癌,Liver,865269,757948,4.3,7.8,C,https://acsjournals.onlinelibrary.wiley.com/doi/full/10.3322/caac.21834,primary-study,2022,需超声+AFP，居家无路径
+cervical,宫颈癌,Cervix uteri,661021,348189,3.3,3.6,A,https://acsjournals.onlinelibrary.wiley.com/doi/full/10.3322/caac.21834,primary-study,2022,自采样 HPV 有居家证据
+all,全部癌症,All cancers,19976499,9743832,100.0,100.0,C,https://acsjournals.onlinelibrary.wiley.com/doi/full/10.3322/caac.21834,primary-study,2022,汇总行，档位不适用；含非黑素瘤皮肤癌，除外该部位为 1873.0 万新发 / 967.0 万死亡

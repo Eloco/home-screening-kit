@@ -1,0 +1,223 @@
+meta:
+  version: "0.1.0"
+  updated: "2026-12-18"
+  scope: "已确诊或高风险慢性病的居家日常监控；不包含治疗决策"
+  not_medical_advice: true
+  design: "只收录“不可逆或需长期用药，且恶化前有可测量前兆”的病种。前兆不可居家测量的病种，不进这张表，进医院复查清单。"
+  price_policy: "工具引用 data/kits.csv 与 data/devices.csv 的 id；价格带同上，未逐项核价"
+
+rules:
+  - id: c-hf-weight
+    condition: "hf"
+    priority: 1
+    title: "心衰：每日体重"
+    do: "每天晨起排尿后、早饭前，用同一台秤、同样衣着称重并记录"
+    tools: ["scale-bia", "bp-arm"]
+    cadence: "每日"
+    threshold:
+      normal: "波动 <1 kg"
+      warn: "3 天内增加 ≥2 kg，或一周 ≥2.5 kg"
+      emergency: "体重骤增同时伴静息气促、不能平卧、下肢水肿加重"
+    action: "黄色区：24 小时内联系医生调整利尿剂；红色区：直接急诊"
+    tier: "A"
+    evidence: "https://wjw.beijing.gov.cn/bmfw_20143/jkzs/jksh/202611/t20261126_4958625.html"
+
+  - id: c-htn-home-bp
+    condition: "htn"
+    priority: 2
+    title: "高血压：家庭血压"
+    do: "连测 7 天，早晚各 1 次、每次 2 遍，取全部读数均值"
+    tools: ["bp-arm"]
+    cadence: "稳定期每月 1 轮；调药期每周 1 轮"
+    threshold:
+      normal: "<135/85 mmHg"
+      warn: "7 天均值 ≥135/85"
+      emergency: "≥180/110 且伴头痛、胸痛、视物模糊"
+    action: "黄色区复诊调药；红色区急诊"
+    tier: "A"
+    evidence: "https://hbp-office.nccd.org.cn/files/%E5%9B%BD%E5%AE%B6%E5%9F%BA%E5%B1%82%E9%AB%98%E8%A1%80%E5%8E%8B%E9%98%B2%E6%B2%BB%E7%AE%A1%E7%90%86%E6%8C%87%E5%8D%972025%E7%89%88.pdf"
+
+  - id: c-t2dm-a1c
+    condition: "t2dm"
+    priority: 3
+    title: "2 型糖尿病：HbA1c 与低血糖"
+    do: "HbA1c 干血片每 3–6 个月；空腹血糖每周 1–2 次；出现心慌出汗手抖时立刻测"
+    tools: ["hba1c-dbs", "glu-strip"]
+    cadence: "HbA1c 每 3–6 个月；血糖每周 1–2 次"
+    threshold:
+      normal: "HbA1c <7.0%；空腹 4.4–7.0 mmol/L"
+      warn: "HbA1c ≥7.0%；空腹 ≥7.0；或 <3.9 mmol/L"
+      emergency: "<3.0 mmol/L 或意识改变"
+    action: "黄色区复诊调方案；反复低血糖需立即就医；重度低血糖按急救处理"
+    tier: "A"
+    evidence: "https://onlinelibrary.wiley.com/doi/10.1111/jdi.70359"
+
+  - id: c-ckd-protein
+    condition: "ckd"
+    priority: 4
+    title: "慢性肾脏病：蛋白尿与容量"
+    do: "每月 1 次尿试纸（晨尿中段）+ 家庭血压；浮肿时加测体重"
+    tools: ["urine-dip-10", "bp-arm", "scale-bia"]
+    cadence: "每月"
+    threshold:
+      normal: "尿蛋白阴性；血压 <135/85"
+      warn: "尿蛋白连续 2 次阳性，或血压持续 ≥135/85，或 1 周体重 +2 kg"
+      emergency: "尿量骤减、明显水肿伴气促"
+    action: "黄色区就诊查 eGFR 与 UACR；红色区急诊"
+    tier: "B"
+    evidence: "https://pmc.ncbi.nlm.nih.gov/articles/PMC6595368/pdf/JCLA-33-e22870.pdf"
+    note: "分期只能靠血检；居家只抓蛋白尿出现与容量超负荷"
+
+  - id: c-copd-pef
+    condition: "copd"
+    priority: 5
+    title: "COPD：峰流速与血氧"
+    do: "每周固定时段测 PEF 三次取最佳值；加重期每日测 SpO2"
+    tools: ["peak-flow", "spo2-clip"]
+    cadence: "每周；加重期每日"
+    threshold:
+      normal: "PEF ≥个人基线 80%；SpO2 ≥92%"
+      warn: "PEF 较基线下降 ≥20%，或 SpO2 <90%，或痰量/脓性增加"
+      emergency: "SpO2 <88%，或静息呼吸困难明显加重"
+    action: "黄色区就诊评估急性加重；红色区急诊"
+    tier: "B"
+    evidence: ""
+    note: "未找到可引用的国产设备验证研究，evidence 留空不猜来源；PEF 不能替代肺功能"
+
+  - id: c-af-rhythm
+    condition: "af"
+    priority: 6
+    title: "房颤：心律与心率"
+    do: "开启手表不规则心律提示，收到提示后当场测 ECG 并留存截图"
+    tools: ["watch-ecg"]
+    cadence: "持续被动监测"
+    threshold:
+      normal: "无提示；静息心率 60–100"
+      warn: "出现房颤提示，或静息心率持续 >110"
+      emergency: "伴晕厥、胸痛、明显气促"
+    action: "黄色区做 12 导联或动态心电确认；红色区急诊"
+    tier: "B"
+    evidence: "https://pmc.ncbi.nlm.nih.gov/articles/PMC12823594/pdf/41746_2025_Article_2238.pdf"
+
+  - id: c-chd-vitals
+    condition: "chd"
+    priority: 7
+    title: "冠心病：血压心率与耐量"
+    do: "每日固定时段测血压与静息心率；记录同样强度活动后的感受"
+    tools: ["bp-arm", "watch-ecg"]
+    cadence: "每日"
+    threshold:
+      normal: "血压 90–139/60–89；静息心率 50–100"
+      warn: "收缩压 <90；静息心率持续 >100 或 <50；活动耐量明显下降"
+      emergency: "新发胸痛持续 >15 分钟、含服硝酸甘油不缓解"
+    action: "黄色区尽快就诊；红色区呼叫急救"
+    tier: "B"
+    evidence: ""
+
+  - id: c-gout-ua
+    condition: "gout"
+    priority: 8
+    title: "痛风：血尿酸"
+    do: "每 3–6 个月空腹指尖血测尿酸；发作期不测不调药"
+    tools: ["ua-meter"]
+    cadence: "每 3–6 个月"
+    threshold:
+      normal: "<360 μmol/L（有痛风石者 <300）"
+      warn: ">540 μmol/L"
+      emergency: "关节红肿热痛发作"
+    action: "黄色区评估降尿酸治疗；急性发作按医嘱处理"
+    tier: "A"
+    evidence: "https://lcxy.whuhzzs.com/data/article/lcxy/preview/pdf/lcxyxzz-39-6-476.pdf"
+
+  - id: c-hypothyroid-rate
+    condition: "hypothyroid"
+    priority: 9
+    title: "甲减：心率与体重"
+    do: "每月记录静息心率与体重，作为 TSH 复查之间的粗监测"
+    tools: ["watch-ecg", "scale-bia"]
+    cadence: "每月"
+    threshold:
+      normal: "静息心率 60–100；体重稳定"
+      warn: "静息心率持续 <50，或 1 个月体重 +2 kg 且伴乏力畏寒"
+      emergency: "嗜睡、低温、意识改变（黏液性水肿昏迷前兆）"
+    action: "黄色区复查 TSH/FT4；红色区急诊"
+    tier: "B"
+    evidence: ""
+
+  - id: c-cirrhosis-volume
+    condition: "cirrhosis"
+    priority: 10
+    title: "肝硬化：体重、腹围与意识"
+    do: "每日称重；每周量腹围（脐水平）；家属留意性格与嗜睡变化"
+    tools: ["scale-bia"]
+    cadence: "每日"
+    threshold:
+      normal: "体重稳定，腹围稳定"
+      warn: "3 天体重 +2 kg，或 1 周腹围 +3 cm，或出现嗜睡、性格改变"
+      emergency: "呕血、黑便、意识障碍"
+    action: "黄色区就诊；红色区急诊"
+    tier: "B"
+    evidence: ""
+
+  - id: c-depression-phq9
+    condition: "depression"
+    priority: 11
+    title: "抑郁/焦虑：量表"
+    do: "每 2–4 周做一次 PHQ-9 与 GAD-7，记录分数变化"
+    tools: []
+    cadence: "每 2–4 周"
+    threshold:
+      normal: "PHQ-9 <10 且 GAD-7 <10"
+      warn: "PHQ-9 ≥10，或分数较上次升高 ≥5 分"
+      emergency: "PHQ-9 第 9 题任何非零答案"
+    action: "黄色区就诊精神科/心理科；红色区立即求助或拨打心理援助热线"
+    tier: "A"
+    evidence: ""
+    note: "量表是筛查工具不是诊断；零成本零侵入，证据最充分"
+
+  - id: c-osa-nocturnal
+    condition: "osa"
+    priority: 12
+    title: "睡眠呼吸暂停：夜间血氧"
+    do: "夜间佩戴手表/手环或指夹血氧仪，记录 SpO2 与憋醒次数"
+    tools: ["spo2-clip", "watch-ecg"]
+    cadence: "每日夜间"
+    threshold:
+      normal: "夜间 SpO2 极少 <90%；无频繁憋醒"
+      warn: "SpO2 反复 <90%，或每周 ≥3 次憋醒"
+      emergency: "夜间出现明显心律失常或不能唤醒的嗜睡"
+    action: "黄色区安排睡眠监测；红色区就诊"
+    tier: "B"
+    evidence: ""
+    note: "消费级设备的呼吸事件指数未获诊断级验证，只能作为做 PSG 的理由"
+
+  - id: c-ibd-activity
+    condition: "ibd"
+    priority: 13
+    title: "炎症性肠病：排便与体重"
+    do: "每周记录排便次数、性状（布里斯托分型）、有无肉眼血便"
+    tools: ["scale-bia"]
+    cadence: "每周"
+    threshold:
+      normal: "排便次数稳定，无血便，体重稳定"
+      warn: "排便次数较基线增加 ≥50%，或出现肉眼血便，或 1 个月体重下降 >5%"
+      emergency: "大量血便、剧烈腹痛、发热"
+    action: "黄色区就诊查粪钙卫蛋白；红色区急诊"
+    tier: "B"
+    evidence: ""
+
+hospital_followup:
+  note: "以下复查项目无法居家替代，按病种固定周期执行；本表只列项目，不给周期建议（周期由主诊医生定）"
+  items:
+    - condition: "hf"
+      tests: ["NT-proBNP", "超声心动图", "肾功能与电解质"]
+    - condition: "ckd"
+      tests: ["eGFR", "尿白蛋白肌酐比", "电解质", "血红蛋白"]
+    - condition: "t2dm"
+      tests: ["眼底照相", "足部检查", "尿白蛋白肌酐比"]
+    - condition: "cirrhosis"
+      tests: ["肝功能与凝血", "血氨", "腹部超声", "胃镜"]
+    - condition: "copd"
+      tests: ["肺功能", "血气"]
+    - condition: "ibd"
+      tests: ["粪钙卫蛋白", "肠镜"]
