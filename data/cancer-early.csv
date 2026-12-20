@@ -1,0 +1,13 @@
+id,cancer_cn,new_cases_wan,deaths_wan,share_new_pct,share_death_pct,home_early_path,home_tier,institutional_path,early_detection_note,source_url,source_kind,captured_at,note
+lung,肺癌,106.1,73.3,22.0,28.5,无（无可用自测标志物）,C,低剂量胸部 CT（吸烟者/高危人群）,肺癌与淋巴瘤被发现时多已偏晚，晚期占比高,http://www.cjco.cn/cn/article/pdf/preview/10.12354/j.issn.1000-8179.2026.20251207.pdf,review,2026-12-18,死亡占比最高的单一癌种，但居家无任何手段
+colorectal,结直肠癌,51.7,24.0,10.7,9.3,便隐血免疫法（FIT）每年 1 次,A,结肠镜（阳性后）,上海大肠癌筛查累计 760 万人次，5 年生存率由 56% 提升至 85%,http://www.cjco.cn/cn/article/pdf/preview/10.12354/j.issn.1000-8179.2026.20251207.pdf,review,2026-12-18,居家手段里唯一能实质改变结局的一项；阳性预测值低但阴性预测值接近 100%
+thyroid,甲状腺癌,46.6,,9.7,,不建议自测筛查,C,超声（仅限有结节或症状者）,城市女性病例约 83% 归因于过度诊断,https://www.thelancet.com/pdfs/journals/landia/PIIS2213-8587(21)00083-8.pdf,primary-study,2026-12-18,发病高、死亡极低；主动剔除项
+liver,肝癌,36.8,31.7,7.6,12.3,无（AFP 需静脉血）,C,腹部超声 + AFP，乙肝/丙肝携带者每 6 个月,乙肝高发区已有成熟筛查路径,http://www.cjco.cn/cn/article/pdf/preview/10.12354/j.issn.1000-8179.2026.20251207.pdf,review,2026-12-18,死亡第二；居家无法覆盖，但乙肝携带状态可通过既往化验单确认
+stomach,胃癌,35.8,26.0,7.4,10.1,幽门螺杆菌粪便抗原（覆盖病因环节）,B,胃镜（高发区、有家族史者）,胃癌早期筛查仍是短板,https://xuebao.jlu.edu.cn/yxb/CN/article/downloadArticleFile.do?attachType=PDF&id=5232,review,2026-12-18,Hp 只解决“感染”这一环，阳性/阴性都不能替代胃镜
+breast-female,女性乳腺癌,35.7,7.5,7.4,2.9,无（自检不降低死亡率）,C,超声 + 钼靶,乳腺癌早诊率稳定在七成以上,http://www.cjco.cn/cn/article/pdf/preview/10.12354/j.issn.1000-8179.2026.20251207.pdf,review,2026-12-18,自检只能熟悉基线，不能替代影像
+esophagus,食管癌,22.4,18.8,4.6,7.3,无,C,胃镜（高发区）,食管癌死亡率年均下降约 4.5%，主要来自治疗与早诊改善,http://www.cjco.cn/cn/article/pdf/preview/10.12354/j.issn.1000-8179.2026.20251207.pdf,review,2026-12-18,
+cervical,宫颈癌,15.7,5.6,3.1,2.2,阴道自采样 HPV（PCR 法）,A,阴道镜（阳性后）,宫颈癌早诊率稳定在九成以上；适龄妇女筛查率约 68%,http://hncis.wsjkw.henan.gov.cn/fuke/upload/files/2024/12/3747e0d2b7ee975d.pdf,consensus,2026-12-18,居家自采样与医生取样相对敏感性 0.96–0.99
+prostate,前列腺癌,13.4,4.8,2.8,1.9,无（PSA 需静脉血）,C,PSA（需与医生讨论获益与过度诊断）,,http://www.cjco.cn/cn/article/pdf/preview/10.12354/j.issn.1000-8179.2026.20251207.pdf,review,2026-12-18,
+pancreas,胰腺癌,11.9,10.6,2.5,4.1,无,C,无有效人群筛查手段,,http://www.cjco.cn/cn/article/pdf/preview/10.12354/j.issn.1000-8179.2026.20251207.pdf,review,2026-12-18,发病率与死亡率几乎相等，属于“发现即晚期”的类型
+brain,脑肿瘤,,5.7,,2.2,无,C,无筛查手段，靠症状识别,,http://www.cjco.cn/cn/article/pdf/preview/10.12354/j.issn.1000-8179.2026.20251207.pdf,review,2026-12-18,
+bladder,膀胱癌,,4.1,,1.6,尿隐血试纸（不特异，仅作提示）,C,膀胱镜 + 尿细胞学,,https://pmc.ncbi.nlm.nih.gov/articles/PMC6595368/pdf/JCLA-33-e22870.pdf,primary-study,2026-12-18,尿隐血阳性更常见于感染、结石、运动后；不能作为膀胱癌筛查

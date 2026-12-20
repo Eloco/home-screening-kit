@@ -1,0 +1,72 @@
+id,metric,value,unit,population,period,source_url,source_kind,note
+cancer-new-cases,全部恶性肿瘤新发病例,482.47,万例,中国,2022,https://pmc.ncbi.nlm.nih.gov/articles/PMC12780754/pdf/cjcr-37-6-912.pdf,primary-study,国家癌症中心登记数据；粗发病率341.75/10万
+cancer-deaths,全部恶性肿瘤死亡,257.42,万例,中国,2022,https://pmc.ncbi.nlm.nih.gov/articles/PMC12780754/pdf/cjcr-37-6-912.pdf,primary-study,粗死亡率182.34/10万
+cancer-asmr-inc,全部癌症年龄标化发病率,201.6,/10万,中国,2022,https://www.qk.sjtu.edu.cn/jdcp/fileup/1671-2870/PDF/1752188766825-161598629.pdf,secondary-analysis,全球癌症统计报告解读
+cancer-asmr-mort,全部癌症年龄标化死亡率,96.5,/10万,中国,2022,https://www.qk.sjtu.edu.cn/jdcp/fileup/1671-2870/PDF/1752188766825-161598629.pdf,secondary-analysis,
+cancer-cum-inc-74,0–74岁累积癌症发病风险,20.5,%,中国,2022,https://www.qk.sjtu.edu.cn/jdcp/fileup/1671-2870/PDF/1752188766825-161598629.pdf,secondary-analysis,累积风险，非年度风险
+cancer-cum-mort-74,0–74岁累积癌症死亡风险,10.3,%,中国,2022,https://www.qk.sjtu.edu.cn/jdcp/fileup/1671-2870/PDF/1752188766825-161598629.pdf,secondary-analysis,
+lung-inc,肺癌新发,106.06,万例,中国,2022,https://pmc.ncbi.nlm.nih.gov/articles/PMC12780754/pdf/cjcr-37-6-912.pdf,primary-study,占全部新发22.0%
+lung-death,肺癌死亡,73.33,万例,中国,2022,https://pmc.ncbi.nlm.nih.gov/articles/PMC12780754/pdf/cjcr-37-6-912.pdf,primary-study,占全部癌症死亡28.5%
+crc-inc,结直肠癌新发,51.71,万例,中国,2022,https://pmc.ncbi.nlm.nih.gov/articles/PMC12780754/pdf/cjcr-37-6-912.pdf,primary-study,占10.7%
+thyroid-inc,甲状腺癌新发,46.61,万例,中国,2022,https://pmc.ncbi.nlm.nih.gov/articles/PMC12780754/pdf/cjcr-37-6-912.pdf,primary-study,占9.7%，但死亡率极低，见过度诊断条目
+liver-inc,肝癌新发,36.77,万例,中国,2022,https://pmc.ncbi.nlm.nih.gov/articles/PMC12780754/pdf/cjcr-37-6-912.pdf,primary-study,
+stomach-inc,胃癌新发,35.87,万例,中国,2022,https://pmc.ncbi.nlm.nih.gov/articles/PMC12780754/pdf/cjcr-37-6-912.pdf,primary-study,
+death-share-circulatory,循环系统疾病占全部死亡,45.24,%,上海,2023,https://wsjkw.sh.gov.cn/tjsj2/20240531/970af7b12b274c29ab7d5b7bb693c5e5.html,official-statistics,地方口径，仅作量级参考
+death-share-cancer,肿瘤占全部死亡,23.83,%,上海,2023,https://wsjkw.sh.gov.cn/tjsj2/20240531/970af7b12b274c29ab7d5b7bb693c5e5.html,official-statistics,
+death-share-respiratory,呼吸系统疾病占全部死亡,10.02,%,上海,2023,https://wsjkw.sh.gov.cn/tjsj2/20240531/970af7b12b274c29ab7d5b7bb693c5e5.html,official-statistics,
+death-share-endocrine,内分泌营养代谢疾病占全部死亡,8.93,%,上海,2023,https://wsjkw.sh.gov.cn/tjsj2/20240531/970af7b12b274c29ab7d5b7bb693c5e5.html,official-statistics,
+death-share-injury,损伤和中毒占全部死亡,4.07,%,上海,2023,https://wsjkw.sh.gov.cn/tjsj2/20240531/970af7b12b274c29ab7d5b7bb693c5e5.html,official-statistics,居家平替效率最高的一类
+inpatient-mortality-3a,出院患者死亡率,0.16,%,苏州某三甲（54.6万例）,2022–2024,http://www.jswssygl.org/js/pdf/web/viewer.aspx?file_no=202601126,primary-study,单中心样本，不代表全部医院
+postop-complication-3a,三级公立医院手术患者并发症发生率,0.73,%,全国三级公立医院,2023,https://www.nhc.gov.cn/yzygj/c100067/202503/5afa3c26abf6461ba02bf0f3997d821e.shtml,official-statistics,国家绩效考核监测
+ssi-class1,Ⅰ类切口手术部位感染率,0.02,%,全国三级公立医院,2023,https://www.nhc.gov.cn/yzygj/c100067/202503/5afa3c26abf6461ba02bf0f3997d821e.shtml,official-statistics,
+low-risk-mortality,低风险组病例死亡率,0.002,%,全国三级公立医院,2023,https://www.nhc.gov.cn/yzygj/c100067/202503/5afa3c26abf6461ba02bf0f3997d821e.shtml,official-statistics,衡量“本不该死却死了”的指标
+hai-prevalence,医院感染现患率,1.27,%,全国5736所机构、275万例,2024,http://zggrkzzz.ijournals.cn/zggrkzzz/article/abstract/20251105,primary-study,横断面调查，例次感染率1.38%
+hai-icu,综合ICU医院感染现患率,10.02,%,同上,2024,http://zggrkzzz.ijournals.cn/zggrkzzz/article/abstract/20251105,primary-study,风险集中在ICU/神经外科/血液科
+thyroid-overdiag-female,城市女性甲状腺癌过度诊断比例,83.1,%,中国21个城市登记处,2008–2012,https://www.thelancet.com/pdfs/journals/landia/PIIS2213-8587(21)00083-8.pdf,primary-study,20114例中16721例归因于过度诊断
+thyroid-overdiag-male,城市男性甲状腺癌过度诊断比例,77.3,%,同上,2008–2012,https://www.thelancet.com/pdfs/journals/landia/PIIS2213-8587(21)00083-8.pdf,primary-study,6452例中4986例
+admissions,全国医疗卫生机构入院人次,31192.0,万人次,中国,2024,https://www.nhc.gov.cn/guihuaxxs/c100133/202512/f1c3a3c617484a27a1a26a468afbaeee/files/2024%E5%B9%B4%E6%88%91%E5%9B%BD%E5%8D%AB%E7%94%9F%E5%81%A5%E5%BA%B7%E4%BA%8B%E4%B8%9A%E5%8F%91%E5%B1%95%E7%BB%9F%E8%AE%A1%E5%85%AC%E6%8A%A5-20251201161542231.pdf,official-statistics,其中医院25462.0万人次
+inpatient-cost,医院次均住院费用,9870.0,元,中国,2024,https://www.nhc.gov.cn/guihuaxxs/c100133/202512/f1c3a3c617484a27a1a26a468afbaeee/files/2024%E5%B9%B4%E6%88%91%E5%9B%BD%E5%8D%AB%E7%94%9F%E5%81%A5%E5%BA%B7%E4%BA%8B%E4%B8%9A%E5%8F%91%E5%B1%95%E7%BB%9F%E8%AE%A1%E5%85%AC%E6%8A%A5-20251201161542231.pdf,official-statistics,按当年价格比上年下降4.3%
+global-deaths,全球死亡总数,6800,万例,全球,2021,https://apps.who.int/gb/ebwha/pdf_files/WHA78/A78_7-ch.pdf,official-statistics,WHO《2030年可持续发展议程中的卫生问题》；同页给出前十大死因占57%
+global-top10-share,前十大死因占全部死亡,57.0,%,全球,2021,https://apps.who.int/gb/ebwha/pdf_files/WHA78/A78_7-ch.pdf,official-statistics,3900万例 / 6800万例
+global-ncd-deaths,非传染性疾病死亡,4300,万例,全球,2021,https://www.who.int/zh/news-room/fact-sheets/detail/noncommunicable-diseases,official-statistics,占非大流行相关死亡的75%
+global-ncd-share,非传染性疾病占非大流行死亡,75.0,%,全球,2021,https://www.who.int/zh/news-room/fact-sheets/detail/noncommunicable-diseases,official-statistics,
+global-cvd-deaths,心血管疾病死亡,1900,万例,全球,2021,https://www.who.int/zh/news-room/fact-sheets/detail/noncommunicable-diseases,official-statistics,原文为“至少1900万”；全球第一大死因类别
+global-cancer-deaths,癌症死亡,1000,万例,全球,2021,https://www.who.int/zh/news-room/fact-sheets/detail/noncommunicable-diseases,official-statistics,
+global-resp-deaths,慢性呼吸系统疾病死亡,400,万例,全球,2021,https://www.who.int/zh/news-room/fact-sheets/detail/noncommunicable-diseases,official-statistics,
+global-diabetes-deaths,糖尿病相关死亡,200,万例,全球,2021,https://www.who.int/zh/news-room/fact-sheets/detail/noncommunicable-diseases,official-statistics,原文为“超过200万”，含糖尿病所致肾病死亡
+global-ncd-lmic-share,非传染性疾病死亡发生在低收入与中等收入国家,73.0,%,全球·低收入与中等收入国家,2021,https://www.who.int/zh/news-room/fact-sheets/detail/noncommunicable-diseases,official-statistics,
+global-premature-lmic-share,70岁前非传染性疾病死亡发生在低中收入国家,82.0,%,全球·低收入与中等收入国家,2021,https://www.who.int/zh/news-room/fact-sheets/detail/noncommunicable-diseases,official-statistics,
+global-stroke-lmic-share,卒中死亡发生在低收入与中等收入国家,87.0,%,全球·低收入与中等收入国家,2021,https://international-diabetes-federation.s3.eu-west-1.amazonaws.com/media/uploads/2026/05/WHA79-Recommendation-on-Reducing-the-burden-of-stroke-Agenda-Item-9.pdf,official-guideline,WHO第79届世界卫生大会卒中决议文件
+global-ihd-deaths,缺血性心脏病死亡,944.0,万例,全球,2021,https://academic.oup.com/eurheartj/article/46/20/1907/8086921?searchresult=1,primary-study,"GBD 2021；9,440,000（95%UI 8,820,000–9,960,000）"
+global-covid-deaths,COVID-19 死亡,880,万例,全球,2021,https://japan-who.or.jp/factsheets/factsheets_type/the-top-10-causes-of-death/,secondary-report,WHO《全球十大死因》事实清单引GBD 2021；2021年直接死于COVID-19
+global-lri-deaths,下呼吸道感染死亡,250,万例,全球,2021,https://japan-who.or.jp/factsheets/factsheets_type/the-top-10-causes-of-death/,secondary-report,较2000年减少37万；COVID-19之外最大的传染病死因
+global-lung-cancer-deaths,气管、支气管与肺癌死亡,190,万例,全球,2021,https://japan-who.or.jp/factsheets/factsheets_type/the-top-10-causes-of-death/,secondary-report,2000年为120万
+global-asmr-ihd,缺血性心脏病年龄标化死亡率,108.7,/10万,全球,2021,https://www.healthdata.org/news-events/newsroom/news-releases/life-expectancy-increased-world-addressed-major-killers,primary-study,GBD 2021全球第1位死因
+global-asmr-covid,COVID-19 年龄标化死亡率,94.0,/10万,全球,2021,https://www.healthdata.org/news-events/newsroom/news-releases/life-expectancy-increased-world-addressed-major-killers,primary-study,2021年升至第2位，把卒中挤到第3位
+global-asmr-stroke,卒中年龄标化死亡率,87.4,/10万,全球,2021,https://www.healthdata.org/news-events/newsroom/news-releases/life-expectancy-increased-world-addressed-major-killers,primary-study,1990年为144.3，2021年为87.4
+global-asmr-copd,慢阻肺年龄标化死亡率,45.2,/10万,全球,2021,https://www.healthdata.org/news-events/newsroom/news-releases/life-expectancy-increased-world-addressed-major-killers,primary-study,
+global-asmr-covid-other,其他COVID-19结局年龄标化死亡率,32.3,/10万,全球,2021,https://www.healthdata.org/news-events/newsroom/news-releases/life-expectancy-increased-world-addressed-major-killers,primary-study,GBD把急性COVID与其他COVID结局分列
+global-asmr-neonatal,新生儿疾病年龄标化死亡率,29.6,/10万,全球,2021,https://www.healthdata.org/news-events/newsroom/news-releases/life-expectancy-increased-world-addressed-major-killers,primary-study,
+global-asmr-lri,下呼吸道感染年龄标化死亡率,28.7,/10万,全球,2021,https://www.healthdata.org/news-events/newsroom/news-releases/life-expectancy-increased-world-addressed-major-killers,primary-study,
+global-asmr-dementia,阿尔茨海默病及其他痴呆年龄标化死亡率,25.2,/10万,全球,2021,https://www.healthdata.org/news-events/newsroom/news-releases/life-expectancy-increased-world-addressed-major-killers,primary-study,
+global-asmr-lung-cancer,气管、支气管与肺癌年龄标化死亡率,23.5,/10万,全球,2021,https://www.healthdata.org/news-events/newsroom/news-releases/life-expectancy-increased-world-addressed-major-killers,primary-study,
+global-asmr-diabetes,糖尿病年龄标化死亡率,19.6,/10万,全球,2021,https://www.healthdata.org/news-events/newsroom/news-releases/life-expectancy-increased-world-addressed-major-killers,primary-study,
+global-asmr-ckd,慢性肾脏病年龄标化死亡率,18.5,/10万,全球,2021,https://www.healthdata.org/news-events/newsroom/news-releases/life-expectancy-increased-world-addressed-major-killers,primary-study,
+global-asmr-cirrhosis,肝硬化及其他慢性肝病年龄标化死亡率,16.6,/10万,全球,2021,https://www.healthdata.org/news-events/newsroom/news-releases/life-expectancy-increased-world-addressed-major-killers,primary-study,
+gbd2023-deaths,全球死亡总数（GBD 2023）,6010,万例,全球,2023,https://eprints.whiterose.ac.uk/id/eprint/236499/1/1-s2.0-S0140673625019178-main.pdf,primary-study,95% 不确定区间 5900–6110 万；GBD 2023 修正了 COVID-19 死因误分类
+gbd2023-under5,5岁以下儿童死亡,467,万例,全球,2023,https://www.thelancet.com/pdfs/journals/lancet/PIIS0140-6736(25)01330-3.pdf,primary-study,95% 不确定区间 459–475 万
+gbd2023-mean-age-death,全因平均死亡年龄,63.4,岁,全球,2023,https://eprints.whiterose.ac.uk/id/eprint/236499/1/1-s2.0-S0140673625019178-main.pdf,primary-study,1990 年为 46.8 岁；同期 70 岁前死亡概率在所有超级区域均下降
+gbd2023-life-female,女性出生预期寿命,76.3,岁,全球,2023,https://www.thelancet.com/pdfs/journals/lancet/PIIS0140-6736(25)01330-3.pdf,primary-study,95% 不确定区间 76.0–76.6；2021 年曾降至 74.7
+gbd2023-life-male,男性出生预期寿命,71.5,岁,全球,2023,https://www.thelancet.com/pdfs/journals/lancet/PIIS0140-6736(25)01330-3.pdf,primary-study,95% 不确定区间 71.2–71.8；2021 年曾降至 69.3
+cn2023-life,人均预期寿命,78.6,岁,中国,2023,https://www.stats.gov.cn/sj/sjjd/202409/t20240925_1956696.html,official-statistics,国家统计局口径；2021 年为 78.2
+cn2022-premature-ncd,重大慢性病过早死亡率（30–70 岁）,15.2,%,中国,2022,https://www.stats.gov.cn/sj/sjjd/202409/t20240925_1956696.html,official-statistics,2015 年为 18.5%，七年下降 3.3 个百分点
+cn2021-cvd-share-rural,心血管病占农村居民死因,48.98,%,中国农村,2021,https://www.nccd.org.cn/Sites/Uploaded/File/2025/12/%E4%B8%AD%E5%9B%BD%E5%BF%83%E8%A1%80%E7%AE%A1%E5%81%A5%E5%BA%B7%E4%B8%8E%E7%96%BE%E7%97%85%E6%8A%A5%E5%91%8A2024.pdf,primary-study,《中国心血管健康与疾病报告 2024》；农村自 2009 年起持续高于城市
+cn2021-cvd-share-urban,心血管病占城市居民死因,47.35,%,中国城市,2021,https://www.nccd.org.cn/Sites/Uploaded/File/2025/12/%E4%B8%AD%E5%9B%BD%E5%BF%83%E8%A1%80%E7%AE%A1%E5%81%A5%E5%BA%B7%E4%B8%8E%E7%96%BE%E7%97%85%E6%8A%A5%E5%91%8A2024.pdf,primary-study,同上；每 5 例死亡中约 2 例为心血管病
+us2024-deaths,美国死亡总数,307.3,万例,美国,2024,https://cdc.gov/nchs/nvss/deaths.htm,official-statistics,"3,072,666 例；较 2023 年少 18,298 例"
+us2024-asmr,美国年龄调整死亡率,722.1,/10万,美国,2024,https://www.govinfo.gov/content/pkg/GOVPUB-HE20_6200-PURL-gpo252909/pdf/GOVPUB-HE20_6200-PURL-gpo252909.pdf,official-statistics,较 2023 年 750.5 下降 3.8%
+us2024-heart,美国心脏病死亡,68.3,万例,美国,2024,https://stacks.cdc.gov/view/cdc/252465/cdc_252465_DS1.pdf,official-statistics,"683,491 例；死因第 1 位"
+us2024-cancer,美国恶性肿瘤死亡,62.0,万例,美国,2024,https://stacks.cdc.gov/view/cdc/252465/cdc_252465_DS1.pdf,official-statistics,"619,876 例；死因第 2 位"
+us2024-top10-share,美国前十位死因占比,70.9,%,美国,2024,https://cdc.gov/nchs/nvss/deaths.htm,official-statistics,第 10 位为自杀；COVID-19 掉出前十
+us2024-life,美国出生预期寿命,79.0,岁,美国,2024,https://www.govinfo.gov/content/pkg/GOVPUB-HE20_6200-PURL-gpo252909/pdf/GOVPUB-HE20_6200-PURL-gpo252909.pdf,official-statistics,历史最高；女 81.4、男 76.5，较 2023 年 78.4 增 0.6 年
+jp2023-life-male,日本男性平均寿命,81.09,岁,日本,2023,https://www.mhlw.go.jp/toukei/saikin/hw/life/life23/index.html,official-statistics,令和5年简易生命表，2024-07-26 公布；比上年增 0.04 年
+jp2023-life-female,日本女性平均寿命,87.14,岁,日本,2023,https://www.mhlw.go.jp/toukei/saikin/hw/life/life23/index.html,official-statistics,同上；比上年增 0.05 年，男女均三年来首次回升

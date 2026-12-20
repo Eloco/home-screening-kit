@@ -1,0 +1,7 @@
+id,name_cn,measures,price_band_cny,price_verified,price_note,certification_cn,accuracy_note,accuracy_tier,evidence_level,source_url,source_kind,captured_at,note
+bp-arm,上臂式电子血压计,血压、脉率,150-500,false,未逐项核价,应选择经准确性验证的型号（ESH/AAMI/ISO 81060-2）,家庭血压诊断阈值≥135/85mmHg；连测5–7天、早晚各1次、每次2–3遍取均值,A,official-guideline,https://hbp-office.nccd.org.cn/files/%E5%9B%BD%E5%AE%B6%E5%9F%BA%E5%B1%82%E9%AB%98%E8%A1%80%E5%8E%8B%E9%98%B2%E6%B2%BB%E7%AE%A1%E7%90%86%E6%8C%87%E5%8D%972025%E7%89%88.pdf,official-guideline,2026-12-18,2024版中国高血压指南已不建议水银血压计；建议每年校准一次
+bp-watch,腕式血压手表（HUAWEI WATCH D2）,血压、ECG、血氧,>1500,true,¥2988，华为商城商品页，2026-12-18抓取,粤械注准20242071034（二类医疗器械）,ISO 81060-2验证：收缩压平均差-0.03mmHg/SD 5.24，舒张压-0.65mmHg/SD 4.66；低血压监测场景敏感79.2%/特异82.0%,A,verified,https://m.vmall.com/product/10086771580154.html,manufacturer-page,2026-12-18,价格与注册证号均可在商品页核对；运动中、末梢灌注差时精度下降，不能替代动态血压的临床判读
+watch-ecg,智能手表ECG/PPG心律提示,心律（房颤提示）,>1500,false,未逐项核价,厂商称获FDA clearance，非中国医疗器械注册,厂商提交数据敏感98.5%/特异99.3%；独立meta分析pooled敏感0.79/特异0.91，不确定图形占15%–25%,B,meta-analysis,https://pmc.ncbi.nlm.nih.gov/articles/PMC12823594/pdf/41746_2025_Article_2238.pdf,meta-analysis,2026-12-18,厂商数据与真实世界差距大，只当提示；无症状人群阳性预测值低
+spo2-clip,指夹式脉搏血氧仪,SpO2、脉率,50-150,false,未逐项核价,,未找到可引用的独立验证来源,C,unverified,,none,2026-12-18,末梢循环差、涂指甲油、运动时读数失真；低氧判断以血气为准，留空不猜来源
+scale-bia,体脂秤,体重、BMI（体脂率为估算）,50-150,false,未逐项核价,,体重与BMI可直接采信；体脂率为生物电阻抗估算，受水合状态影响大,B,unverified,,none,2026-12-18,体重与BMI可直接采信；体脂率为估算值，未找到可引用的独立验证研究，来源留空
+peak-flow,峰流速仪（PEF）,呼气峰流速,50-150,false,未逐项核价,,用于哮喘/COPD自我监测的趋势判断，不用于诊断,B,unverified,,none,2026-12-18,用于哮喘/COPD自我监测的趋势判断；未找到可引用的独立验证研究，来源留空

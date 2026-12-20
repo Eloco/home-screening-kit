@@ -1,0 +1,37 @@
+# Home Screening Kit / 居家体检平替
+
+> An index of health checks that can be done at home, and where they stop. Each item carries a price band, an accuracy class (A/B/C), an evidence level, a threshold and a source URL. Five languages: zh (root), en, ja, ar, ru.
+
+## What it covers
+
+- Home tests: 9 consumables (urine dipstick 10-parameter, FIT, H. pylori stool antigen, HPV self-sampling, uric acid, glucose, lipid, dried blood spot, respiratory antigen).
+- Reusable devices: 6 categories (upper-arm cuff, cuff watch, ECG/PPG watch, pulse oximeter, BIA scale, peak flow).
+- Analytes: 18 categories, each graded by how far home can get (A drives a decision, B screening only, C no home pathway).
+- Cancer: 12 sites, with home and institutional paths side by side.
+- Chronic disease: 13 conditions, with the home signal, cadence, warning threshold and emergency criteria.
+- Risk denominators: 54 rows with definition, period, population and source.
+
+## Key numbers (2022, China; sources in data/)
+
+- Cancer deaths: 2,574,200. Home testing can change the outcome in ~11.5% (colorectal 9.3% + cervical 2.2%).
+- Stomach cancer 10.1%: only the H. pylori infection step, no substitute for endoscopy.
+- No home pathway: ~78.4% (~2.018 million deaths); lung 28.5%, liver 12.3%, oesophagus 7.3%, pancreas 4.1%.
+- Latest global mortality (GBD 2023, published 12 Oct 2025): 60.1 million deaths in 2023 (95% UI 59.0–61.1);
+  mean age at death 63.4 years (46.8 in 1990); life expectancy 76.3 female / 71.5 male; COVID-19 fell from
+  rank 1 in 2021 to rank 20 in 2023; ischaemic heart disease and stroke rank 1 and 2.
+- United States (CDC final 2024, published 29 Jan 2026): 3,072,666 deaths; heart disease 683,491, cancer 619,876;
+  top 10 causes 70.9%; life expectancy 79.0 years (81.4 female / 76.5 male); COVID-19 out of the top 10.
+- Japan (MHLW life table): 81.09 male / 87.14 female (2023).
+- China: life expectancy 78.6 years (2023, NBS); premature NCD mortality (30–70) 15.2% (2022);
+  cardiovascular disease accounts for 48.98% of rural and 47.35% of urban deaths (2021).
+- Worldwide (GLOBOCAN 2022): 19,976,499 new cases, 9,743,832 deaths; home screening evidence covers 12.8%.
+
+## Pages
+
+- / index, /logic.html reasoning chain, /kits.html, /devices.html, /analytes.html, /cancer.html, /chronic.html, /rules.html, /evidence.html, /about.html, /check.html (local result review, no network).
+
+## Limits
+
+- Not a medical device, not medical advice, not a diagnosis.
+- Data are as published at extraction time; revisions after publication are not tracked automatically.
+- Long `note` fields are Chinese-only and not rendered on non-Chinese pages.

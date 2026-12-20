@@ -1,0 +1,11 @@
+{
+  // Cloudflare Worker：纯静态资产托管 site/
+  // 脚本名 = *.workers.dev 子域名。仓库公开，不写在这里：本地部署前自己填，别提交。
+  "name": "__INJECTED_BY_CI__",
+  "compatibility_date": "2026-12-18",
+  "assets": {
+    "directory": "./site",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "404-page"
+  }
+}

@@ -1,0 +1,22 @@
+url,status_code,result,referenced_by,checked_at,error
+http://hncis.wsjkw.henan.gov.cn/fuke/upload/files/2024/12/3747e0d2b7ee975d.pdf,200,ok,analytes:hpv;kits:hpv-self,2026-12-18T10:47:17Z,
+http://www.jswssygl.org/js/pdf/web/viewer.aspx?file_no=202601126,200,ok,risk_denominators:inpatient-mortality-3a,2026-12-18T10:47:17Z,
+http://zggrkzzz.ijournals.cn/zggrkzzz/article/abstract/20251105,200,ok,risk_denominators:hai-prevalence;risk_denominators:hai-icu,2026-12-18T10:47:17Z,
+https://hbp-office.nccd.org.cn/files/%E5%9B%BD%E5%AE%B6%E5%9F%BA%E5%B1%82%E9%AB%98%E8%A1%80%E5%8E%8B%E9%98%B2%E6%B2%BB%E7%AE%A1%E7%90%86%E6%8C%87%E5%8D%972025%E7%89%88.pdf,200,ok,analytes:bp;devices:bp-arm,2026-12-18T10:47:17Z,
+https://journals.sagepub.com/doi/10.1177/0004563221992393,403,warn,analytes:lipid;kits:lipid-meter,2026-12-18T10:47:17Z,Forbidden
+https://lcxy.whuhzzs.com/data/article/lcxy/preview/pdf/lcxyxzz-39-6-476.pdf,200,ok,analytes:uric-acid;kits:ua-meter,2026-12-18T10:47:17Z,
+https://m.vmall.com/product/10086771580154.html,302,warn,devices:bp-watch,2026-12-18T10:47:17Z,"The HTTP server returned a redirect error that would lead to an infinite loop.
+The last 30x error message was:
+Moved Temporarily"
+https://onlinelibrary.wiley.com/doi/10.1111/jdi.70359,403,warn,analytes:glucose;kits:hba1c-dbs,2026-12-18T10:47:17Z,Forbidden
+https://pmc.ncbi.nlm.nih.gov/articles/PMC12780754/pdf/cjcr-37-6-912.pdf,200,ok,risk_denominators:cancer-new-cases;risk_denominators:cancer-deaths;risk_denominators:lung-inc;risk_denominators:lung-death;risk_denominators:crc-inc;risk_denominators:thyroid-inc;risk_denominators:liver-inc;risk_denominators:stomach-inc,2026-12-18T10:47:17Z,
+https://pmc.ncbi.nlm.nih.gov/articles/PMC12823594/pdf/41746_2025_Article_2238.pdf,200,ok,analytes:rhythm;devices:watch-ecg,2026-12-18T10:47:17Z,
+https://pmc.ncbi.nlm.nih.gov/articles/PMC6595368/pdf/JCLA-33-e22870.pdf,200,ok,analytes:urinalysis;kits:urine-dip-10,2026-12-18T10:47:17Z,
+https://wsjkw.sh.gov.cn/tjsj2/20240531/970af7b12b274c29ab7d5b7bb693c5e5.html,,unknown,risk_denominators:death-share-circulatory;risk_denominators:death-share-cancer;risk_denominators:death-share-respiratory;risk_denominators:death-share-endocrine;risk_denominators:death-share-injury,2026-12-18T10:47:17Z,RemoteDisconnected: Remote end closed connection without response
+https://www.nhc.gov.cn/guihuaxxs/c100133/202512/f1c3a3c617484a27a1a26a468afbaeee/files/2024%E5%B9%B4%E6%88%91%E5%9B%BD%E5%8D%AB%E7%94%9F%E5%81%A5%E5%BA%B7%E4%BA%8B%E4%B8%9A%E5%8F%91%E5%B1%95%E7%BB%9F%E8%AE%A1%E5%85%AC%E6%8A%A5-20251201161542231.pdf,200,ok,risk_denominators:admissions;risk_denominators:inpatient-cost,2026-12-18T10:47:17Z,
+https://www.nhc.gov.cn/ylyjs/gzdt/202408/42f43b5f0c4c4ebe90c78ee127959b92.shtml,412,warn,analytes:fit;analytes:imaging;kits:fit-1,2026-12-18T10:47:17Z,Precondition Failed
+https://www.nhc.gov.cn/yzygj/c100067/202503/5afa3c26abf6461ba02bf0f3997d821e.shtml,412,warn,risk_denominators:postop-complication-3a;risk_denominators:ssi-class1;risk_denominators:low-risk-mortality,2026-12-18T10:47:17Z,Precondition Failed
+https://www.qk.sjtu.edu.cn/jdcp/fileup/1671-2870/PDF/1752188766825-161598629.pdf,502,warn,risk_denominators:cancer-asmr-inc;risk_denominators:cancer-asmr-mort;risk_denominators:cancer-cum-inc-74;risk_denominators:cancer-cum-mort-74,2026-12-18T10:47:17Z,Bad Gateway
+https://www.sinocare.com/uploadfiles/20211129/2021112914174700508.pdf,200,ok,kits:glu-strip,2026-12-18T10:47:17Z,
+https://www.thelancet.com/pdfs/journals/landia/PIIS2213-8587(21)00083-8.pdf,403,warn,risk_denominators:thyroid-overdiag-female;risk_denominators:thyroid-overdiag-male,2026-12-18T10:47:17Z,Forbidden
+https://xuebao.jlu.edu.cn/yxb/CN/article/downloadArticleFile.do?attachType=PDF&id=5232,,unknown,analytes:hpylori;kits:hp-sat,2026-12-18T10:47:17Z,timed out

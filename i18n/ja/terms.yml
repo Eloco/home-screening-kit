@@ -1,0 +1,236 @@
+
+units:
+  "%": "{v}%"
+  "万例": "{v}M例"
+  "万人次": "{v}M人"
+  "元": "{v}元"
+  "岁": "{v}歳"
+  "/10万": "{v}/10万人"
+pop:
+  "日本": "日本"
+  "美国": "米国"
+  "中国城市": "中国都市"
+  "中国农村": "中国農村"
+  "全球·低收入与中等收入国家": "世界・低中所得国"
+  "全球": "世界"
+  "中国": "中国"
+  "上海": "上海"
+  "中国21个城市登记处": "中国21都市の登録"
+  "全国5736所机构、275万例": "全国5,736施設・275万例"
+  "全国三级公立医院": "全国の公立三次医療機関"
+  "同上": "同上"
+  "苏州某三甲（54.6万例）": "蘇州の三次医療機関1施設（54.6万例）"
+th:
+  kits: ["商品", "対象", "価格帯", "精度", "出典"]
+  devices: ["機器", "測れるもの", "価格帯", "精度", "出典"]
+  analytes: ["指標", "在宅の手段", "カバレッジ", "出典"]
+  cancer: ["部位", "新規(万)", "死亡(万)", "死亡占比", "在宅の経路", "病院の経路"]
+  chronic: ["疾患", "患者数", "在宅の前兆と頻度", "警告の閾値"]
+  evidence: ["指標", "値", "期間", "出典"]
+
+logic:
+  causes: ["循環器疾患", "悪性腫瘍", "呼吸器疾患", "内分泌・栄養・代謝疾患", "損傷および中毒"]
+  hospital: ["退院患者死亡率", "低リスク群死亡率", "Ⅰ類切開創の手術部位感染率", "手術患者の合併症発生率", "医療関連感染の現患率", "総合ICUの医療関連感染現患率"]
+  th_cause: ["死因", "割合", "年", "口径", "出典"]
+  th_hosp: ["院内指標", "値", "口径", "出典"]
+
+rules:
+  r-bp-baseline: {title: "家庭血圧の基準値"}
+  r-metabolic-panel: {title: "脂質・HbA1c・肝腎機能の年1回まとめ"}
+  r-lipid-selfmeter: {title: "乾式脂質計（傾向のみ）"}
+  r-uric-acid: {title: "尿酸"}
+  r-fit: {title: "便潜血免疫法（FIT）"}
+  r-hp-screen: {title: "ピロリ菌の初回スクリーニング（使い捨て）"}
+  r-hpv-self: {title: "子宮頸がん検診（自己採取HPV）"}
+  r-urine-dip: {title: "尿検査10項目（四半期ごと）"}
+  r-rhythm-watch: {title: "スマートウォッチの不整脈通知"}
+  r-body-trend: {title: "体重・腹囲"}
+
+hospital_only:
+  h-ldct: {title: "低線量胸部CT"}
+  h-colonoscopy: {title: "大腸内視鏡（生涯に一度は）"}
+  h-liver-us: {title: "肝臓超音波＋AFP"}
+
+stop_rules:
+  - "原因不明の体重減少が5%を超える"
+  - "2週間以上続く発熱、または夜間の発汗"
+  - "排便習慣の変化、または血便"
+  - "無痛性の肉眼的血尿"
+  - "硬く固定されたしこりを触れる"
+  - "安静時の胸痛、または労作後の著明な息切れ"
+  - "片側の四肢の脱力、ろれつが回らない、口角の下垂"
+  - "血圧7日平均が135/85以上で、頭痛・動悸・視界のかすみを伴う"
+  - "症状と明らかに食い違う結果が、2回続けて一致した"
+
+cadence:
+  "一生 1 次；根除后复查必须回医院": "生涯1回。除菌後の確認は病院で"
+  "健康人群每年 1 轮；有家族史或既往偏高者每 3 个月 1 轮": "健常者は年1回。家族歴または既往高値は3か月ごと"
+  "持续被动监测": "継続的な受動監視"
+  "每 2–3 个月": "2〜3か月ごと"
+  "每 2–4 周": "2〜4週ごと"
+  "每 3 个月": "3か月ごと"
+  "每 3–6 个月": "3〜6か月ごと"
+  "每 6 个月；有痛风史者每 3 个月": "6か月ごと。痛風の既往は3か月ごと"
+  "每年 1 次": "年1回"
+  "每年 1 次，建议固定在同一月份以便纵向比较": "年1回。比較のため同じ月に固定"
+  "每月": "毎月"
+  "每月 1 次": "月1回"
+  "每周": "毎週"
+  "每周 1 次，加重期每日": "週1回。増悪期は毎日"
+  "每日": "毎日"
+  "每日夜间": "毎晩"
+  "每日晨起排尿后、早饭前固定称重": "毎朝、排尿後・朝食前に同じ条件で計測"
+  "HbA1c 每 3–6 个月；空腹血糖每周 1–2 次": "HbA1cは3〜6か月ごと、空腹時血糖は週1〜2回"
+  "连测 7 天，早晚各 1 次、每次 2 遍": "7日連続。朝晩1回ずつ、各2回測定"
+  "阴性者每 3 年 1 次": "陰性者は3年に1回"
+
+den:
+  cancer-new-cases: {metric: "全悪性腫瘍の新規発症"}
+  cancer-deaths: {metric: "全悪性腫瘍の死亡"}
+  cancer-asmr-inc: {metric: "年齢調整がん罹患率"}
+  cancer-asmr-mort: {metric: "年齢調整がん死亡率"}
+  cancer-cum-inc-74: {metric: "0–74歳の累積がん罹患リスク"}
+  cancer-cum-mort-74: {metric: "0–74歳の累積がん死亡リスク"}
+  lung-inc: {metric: "肺がん新規発症"}
+  lung-death: {metric: "肺がん死亡"}
+  crc-inc: {metric: "大腸がん新規発症"}
+  thyroid-inc: {metric: "甲状腺がん新規発症"}
+  liver-inc: {metric: "肝がん新規発症"}
+  stomach-inc: {metric: "胃がん新規発症"}
+  death-share-circulatory: {metric: "循環器疾患が全死亡に占める割合"}
+  death-share-cancer: {metric: "腫瘍が全死亡に占める割合"}
+  death-share-respiratory: {metric: "呼吸器疾患が全死亡に占める割合"}
+  death-share-endocrine: {metric: "内分泌・栄養・代謝疾患の割合"}
+  death-share-injury: {metric: "損傷および中毒の割合"}
+  inpatient-mortality-3a: {metric: "退院患者死亡率"}
+  postop-complication-3a: {metric: "公立三次医療機関の手術患者合併症率"}
+  ssi-class1: {metric: "Ⅰ類切開創の手術部位感染率"}
+  low-risk-mortality: {metric: "低リスク群の死亡率"}
+  hai-prevalence: {metric: "医療関連感染の現患率"}
+  hai-icu: {metric: "総合ICUの医療関連感染現患率"}
+  thyroid-overdiag-female: {metric: "都市部女性の甲状腺がん過剰診断割合"}
+  thyroid-overdiag-male: {metric: "都市部男性の甲状腺がん過剰診断割合"}
+  admissions: {metric: "全国の入院件数"}
+  inpatient-cost: {metric: "入院1件あたりの平均費用"}
+
+  global-deaths: {metric: "世界の死亡総数"}
+  global-top10-share: {metric: "上位10死因が全死亡に占める割合"}
+  global-ncd-deaths: {metric: "非感染性疾患（NCD）による死亡"}
+  global-ncd-share: {metric: "非パンデミック死亡に占めるNCDの割合"}
+  global-cvd-deaths: {metric: "心血管疾患による死亡"}
+  global-cancer-deaths: {metric: "がんでの死亡"}
+  global-resp-deaths: {metric: "慢性呼吸器疾患による死亡"}
+  global-diabetes-deaths: {metric: "糖尿病関連の死亡"}
+  global-ncd-lmic-share: {metric: "低中所得国におけるNCD死亡"}
+  global-premature-lmic-share: {metric: "低中所得国における70歳未満のNCD死亡"}
+  global-stroke-lmic-share: {metric: "低中所得国における脳卒中死亡"}
+  global-ihd-deaths: {metric: "虚血性心疾患による死亡"}
+  global-covid-deaths: {metric: "COVID-19 による死亡"}
+  global-lri-deaths: {metric: "下気道感染症による死亡"}
+  global-lung-cancer-deaths: {metric: "気管・気管支・肺がんによる死亡"}
+  global-asmr-ihd: {metric: "虚血性心疾患の年齢標準化死亡率"}
+  global-asmr-covid: {metric: "COVID-19 の年齢標準化死亡率"}
+  global-asmr-stroke: {metric: "脳卒中の年齢標準化死亡率"}
+  global-asmr-copd: {metric: "COPD の年齢標準化死亡率"}
+  global-asmr-covid-other: {metric: "その他の COVID-19 転帰の年齢標準化死亡率"}
+  global-asmr-neonatal: {metric: "新生児疾患の年齢標準化死亡率"}
+  global-asmr-lri: {metric: "下気道感染症の年齢標準化死亡率"}
+  global-asmr-dementia: {metric: "アルツハイマー病および他の認知症の年齢標準化死亡率"}
+  global-asmr-lung-cancer: {metric: "気管・気管支・肺がんの年齢標準化死亡率"}
+  global-asmr-diabetes: {metric: "糖尿病の年齢標準化死亡率"}
+  global-asmr-ckd: {metric: "慢性腎臓病の年齢標準化死亡率"}
+  global-asmr-cirrhosis: {metric: "肝硬変および他の慢性肝疾患の年齢標準化死亡率"}
+  gbd2023-deaths: {metric: "世界の死亡総数（GBD 2023）"}
+  gbd2023-under5: {metric: "5歳未満の死亡"}
+  gbd2023-mean-age-death: {metric: "全死因の平均死亡年齢"}
+  gbd2023-life-female: {metric: "女性の出生時平均余命"}
+  gbd2023-life-male: {metric: "男性の出生時平均余命"}
+  cn2023-life: {metric: "平均余命"}
+  cn2022-premature-ncd: {metric: "主要な慢性疾患による30–70歳の早期死亡率"}
+  cn2021-cvd-share-rural: {metric: "農村の死因に占める心血管疾患"}
+  cn2021-cvd-share-urban: {metric: "都市の死因に占める心血管疾患"}
+  us2024-deaths: {metric: "米国の死亡総数"}
+  us2024-asmr: {metric: "米国の年齢調整死亡率"}
+  us2024-heart: {metric: "米国の心疾患死亡"}
+  us2024-cancer: {metric: "米国の悪性腫瘍死亡"}
+  us2024-top10-share: {metric: "米国の上位10死因の割合"}
+  us2024-life: {metric: "米国の出生時平均余命"}
+  jp2023-life-male: {metric: "日本の男性平均寿命"}
+  jp2023-life-female: {metric: "日本の女性平均寿命"}
+kits:
+  urine-dip-10: {name: "尿試験紙10項目", analyte: "白血球エステラーゼ・潜血・タンパク・糖・ケトン・ビリルビン・亜硝酸・pH・比重・ウロビリノゲン"}
+  fit-1: {name: "便潜血免疫法（FIT）自己採取キット", analyte: "ヒトヘモグロビン"}
+  hp-sat: {name: "ピロリ菌便中抗原自己検査", analyte: "H. pylori 抗原"}
+  hpv-self: {name: "自己採取膣HPV検査（PCR）", analyte: "高リスクHPV DNA"}
+  ua-meter: {name: "尿酸測定器と試験紙", analyte: "血中尿酸"}
+  glu-strip: {name: "血糖測定器と試験紙", analyte: "血糖"}
+  lipid-meter: {name: "乾式脂質測定器と試験紙", analyte: "総コレステロール・中性脂肪・HDL（LDLは通常計算値）"}
+  hba1c-dbs: {name: "乾血滴郵送パネル", analyte: "HbA1c（同じ研究でクレアチニン・LDL・HDL・総コレステロールも測定）"}
+  resp-antigen: {name: "呼吸器抗原自己検査（インフルA/B・SARS-CoV-2・マイコプラズマ）", analyte: "ウイルスおよびマイコプラズマ抗原"}
+
+devices:
+  bp-arm: {name: "上腕式電子血圧計", measures: "血圧・脈拍"}
+  bp-watch: {name: "腕時計型血圧計（HUAWEI WATCH D2）", measures: "血圧・心電図・SpO2"}
+  watch-ecg: {name: "スマートウォッチの心電図／PPG通知", measures: "心調律（心房細動の通知）"}
+  spo2-clip: {name: "指尖パルスオキシメータ", measures: "SpO2・脈拍"}
+  scale-bia: {name: "生体インピーダンス体重計", measures: "体重・BMI（体脂肪は推定値）"}
+  peak-flow: {name: "ピークフローメーター（PEF）", measures: "最大呼気流量"}
+
+analytes:
+  bp: {category: "血圧", home_option: "上腕式電子血圧計、腕時計型血圧計"}
+  glucose: {category: "糖代謝", home_option: "指尖血糖計、乾血滴HbA1c"}
+  lipid: {category: "血中脂質", home_option: "乾式脂質計（傾向）、乾血滴パネル"}
+  uric-acid: {category: "プリン体代謝", home_option: "尿酸測定器と試験紙"}
+  urinalysis: {category: "尿検査", home_option: "10項目試験紙"}
+  fit: {category: "消化管出血", home_option: "自己採取キット"}
+  hpylori: {category: "感染", home_option: "便中抗原自己検査"}
+  hpv: {category: "がん検診", home_option: "自己採取膣サンプル、PCR"}
+  liver: {category: "肝機能", home_option: "承認された在宅検査なし"}
+  kidney: {category: "腎機能", home_option: "なし"}
+  cbc: {category: "血液", home_option: "ヘモグロビン専用の在宅計のみ"}
+  thyroid: {category: "内分泌", home_option: "なし"}
+  electrolyte: {category: "電解質", home_option: "なし"}
+  tumor-marker: {category: "腫瘍マーカー", home_option: "なし。健常者には推奨しない"}
+  imaging: {category: "画像・内視鏡", home_option: "なし"}
+  rhythm: {category: "心調律", home_option: "スマートウォッチの心電図／PPG通知"}
+  spo2: {category: "酸素化", home_option: "指尖パルスオキシメータ"}
+  body: {category: "体格", home_option: "体組成計とメジャー"}
+
+cancer_early:
+  lung: {cancer: "肺がん", home_early_path: "なし（使える自己検査マーカーがない）", institutional_path: "喫煙者・高危険群に低線量胸部CT"}
+  colorectal: {cancer: "大腸がん", home_early_path: "年1回のFIT", institutional_path: "FIT陽性後の大腸内視鏡"}
+  thyroid: {cancer: "甲状腺がん", home_early_path: "在宅検診は推奨しない", institutional_path: "結節や症状がある場合のみ超音波"}
+  liver: {cancer: "肝がん", home_early_path: "なし（AFPは静脈血が必要）", institutional_path: "HBV/HCVキャリアに腹部超音波＋AFPを6か月ごと"}
+  stomach: {cancer: "胃がん", home_early_path: "ピロリ菌便中抗原（感染の一环のみ）", institutional_path: "高罹患地域・家族歴ありに内視鏡"}
+  breast-female: {cancer: "乳がん（女性）", home_early_path: "なし（自己触診は死亡率を下げない）", institutional_path: "超音波＋マンモグラフィ"}
+  esophagus: {cancer: "食道がん", home_early_path: "なし", institutional_path: "高罹患地域に内視鏡"}
+  cervical: {cancer: "子宮頸がん", home_early_path: "自己採取HPV（PCR）", institutional_path: "陽性時のコルポスコピー"}
+  prostate: {cancer: "前立腺がん", home_early_path: "なし（PSAは静脈血が必要）", institutional_path: "PSA、医師と相談して判断"}
+  pancreas: {cancer: "膵がん", home_early_path: "なし", institutional_path: "有効な集団検診はない"}
+  brain: {cancer: "脳腫瘍", home_early_path: "なし", institutional_path: "検診はなく、症状起点の診断"}
+  bladder: {cancer: "膀胱がん", home_early_path: "尿試験紙の潜血（非特異的、手がかりのみ）", institutional_path: "膀胱鏡＋尿細胞診"}
+
+chronic:
+  hf: {condition: "心不全", home_signal: "毎日の体重、安静時脈拍、息切れと浮腫の自覚", warn_threshold: "3日で2kg以上、または1週で2.5kg以上の体重増加"}
+  htn: {condition: "高血圧", home_signal: "家庭血圧", warn_threshold: "7日平均が135/85 mmHg以上"}
+  t2dm: {condition: "2型糖尿病", home_signal: "HbA1c、空腹時血糖、体重、腹囲", warn_threshold: "HbA1c 7.0%以上、空腹時血糖7.0 mmol/L以上、または3.9 mmol/L未満の低血糖"}
+  ckd: {condition: "慢性腎臓病", home_signal: "血圧、尿タンパク、体重、浮腫", warn_threshold: "尿タンパク2回連続陽性、血圧が135/85以上で持続、または1週で2kg以上の体重増加"}
+  copd: {condition: "慢性閉塞性肺疾患", home_signal: "ピークフロー、SpO2、症状スコア", warn_threshold: "PEFが個人基準より20%以上低下、安静時SpO2 90%未満、または痰量・膿性痰の増加"}
+  af: {condition: "心房細動", home_signal: "心調律（不規則の通知）", warn_threshold: "心房細動の通知、または安静時脈拍が110/分を超えて持続"}
+  chd: {condition: "冠動脈疾患", home_signal: "血圧、安静時脈拍、体重、運動耐容能", warn_threshold: "安静時脈拍が100超または50未満、収縮期血圧90 mmHg未満、運動耐容能の明らかな低下"}
+  gout: {condition: "痛風・高尿酸血症", home_signal: "血中尿酸", warn_threshold: "尿酸540 μmol/L超、または関節の腫脹・発赤・熱感・痛みの発作"}
+  hypothyroid: {condition: "甲状腺機能低下症", home_signal: "安静時脈拍、体重、寒気・倦怠感", warn_threshold: "安静時脈拍が50/分未満で持続、または1か月で2kg超の体重増加に倦怠感を伴う"}
+  cirrhosis: {condition: "肝硬変", home_signal: "体重、腹囲、尿量、意識状態", warn_threshold: "3日で2kg以上の体重増加、1週で3cm以上の腹囲増加、または傾眠・性格変化"}
+  depression: {condition: "うつ・不安障害", home_signal: "標準化自記式尺度", warn_threshold: "PHQ-9が10点以上、または第9項目（自傷念慮）に0以外の回答"}
+  osa: {condition: "睡眠時無呼吸", home_signal: "夜間SpO2、呼吸数、いびきと夜間覚醒", warn_threshold: "夜間SpO2の90%未満が反復、または週3回以上の夜間覚醒"}
+  ibd: {condition: "炎症性腸疾患", home_signal: "排便回数、血便、体重", warn_threshold: "排便回数が基準より50%以上増加、肉眼的血便、または1か月で5%超の体重減少"}
+
+global:
+  causes: ["虚血性心疾患", "COVID-19", "脳卒中", "慢性閉塞性肺疾患", "COVID-19のその他の転帰",
+           "新生児疾患", "下気道感染症", "アルツハイマー病およびその他の認知症",
+           "気管・気管支・肺がん", "糖尿病", "慢性腎臓病", "肝硬変およびその他の慢性肝疾患"]
+  groups: ["全死亡", "非感染性疾患 合計", "心血管疾患", "がん", "慢性呼吸器疾患", "糖尿病関連"]
+  th_rank: ["順位", "死因", "年齢標準化死亡率", "年", "出典"]
+  th_vol: ["区分", "死亡数", "年", "母集団", "出典"]
+
+global_cancer: ["部位", "世界の新規(万)", "世界の死亡(万)", "世界のがん死亡に占める", "出典"]

@@ -1,0 +1,19 @@
+id,category,examples,hospital_method,home_option,coverage,gap_reason,source_url,note
+bp,血压,收缩压、舒张压,诊室血压/24h动态血压,上臂式电子血压计；腕式血压手表,A,,https://hbp-office.nccd.org.cn/files/%E5%9B%BD%E5%AE%B6%E5%9F%BA%E5%B1%82%E9%AB%98%E8%A1%80%E5%8E%8B%E9%98%B2%E6%B2%BB%E7%AE%A1%E7%90%86%E6%8C%87%E5%8D%972025%E7%89%88.pdf,家庭135/85与诊室140/90是两套阈值，不能混用
+glucose,糖代谢,空腹血糖、HbA1c、餐后血糖,静脉血生化/免疫,指尖血糖仪；干血片寄检HbA1c,A,,https://onlinelibrary.wiley.com/doi/10.1111/jdi.70359,HbA1c不需空腹，最适合居家；确诊糖尿病仍须静脉血
+lipid,血脂,TC、TG、HDL、LDL,静脉血生化,干式血脂仪（趋势）；干血片寄检,B,市售自测MARD 6%–20%，LDL多为计算值，产品间差异极大,https://journals.sagepub.com/doi/10.1177/0004563221992393,只能看趋势，不能替代静脉血脂
+uric-acid,嘌呤代谢,血尿酸,静脉血生化,尿酸仪+试纸,A,,https://lcxy.whuhzzs.com/data/article/lcxy/preview/pdf/lcxyxzz-39-6-476.pdf,与静脉血Kappa 0.947
+urinalysis,尿液,蛋白、隐血、白细胞、亚硝酸盐、葡萄糖,尿干化学+尿沉渣镜检,10项试纸,B,干化学半定量，无镜检与培养，阳性预测值低,https://pmc.ncbi.nlm.nih.gov/articles/PMC6595368/pdf/JCLA-33-e22870.pdf,阴性可信，阳性需复查
+fit,消化道出血,粪便血红蛋白,免疫法FIT,自采盒,A,,https://www.nhc.gov.cn/ylyjs/gzdt/202408/42f43b5f0c4c4ebe90c78ee127959b92.shtml,40岁起每年1次
+hpylori,感染,幽门螺杆菌抗原,C13/C14呼气试验或胃镜活检,粪便抗原自测,A,根除后复查不适用,https://xuebao.jlu.edu.cn/yxb/CN/article/downloadArticleFile.do?attachType=PDF&id=5232,仅初筛
+hpv,肿瘤筛查,高危型HPV DNA,医生取样PCR,阴道自采样PCR,A,,http://hncis.wsjkw.henan.gov.cn/fuke/upload/files/2024/12/3747e0d2b7ee975d.pdf,必须PCR法
+liver,肝功能,ALT、AST、胆红素、白蛋白,静脉血生化,无获批居家自测,C,需静脉血清，且样本稳定性与校准要求高，干血片未见同等级验证,,留空不猜来源；这是平替方案的第一道硬边界
+kidney,肾功能,肌酐、eGFR、尿素,静脉血生化,无,C,同肝功能,,干血片研究虽覆盖肌酐，但中国境内无对应获批自测产品；无居家方法故来源留空
+cbc,血液,白细胞、血红蛋白、血小板、分类,静脉血五分类,仅家用血红蛋白单项仪,C,无法替代五分类，感染与血液病线索会漏,,家用仅有血红蛋白单项仪，无五分类；技术路径上无居家替代，故来源留空
+thyroid,内分泌,TSH、FT3、FT4,静脉血免疫,无,C,需静脉血清与免疫平台,,需静脉血清与免疫平台，甲状腺超声更无居家替代；来源留空
+electrolyte,电解质,钾、钠、氯、钙,静脉血,无,C,技术路径上无法居家,,技术路径上无法居家；来源留空
+tumor-marker,肿瘤标志物,AFP、CEA、CA125、CA19-9,静脉血免疫,无，且不推荐健康人筛查,C,假阳性高、后续检查代价大,,无居家方法且不推荐健康人筛查，故来源留空
+imaging,影像与内镜,肺结节、结肠息肉、结石、甲状腺结节,低剂量CT、超声、胃肠镜,无,C,原理上不可居家替代,https://www.nhc.gov.cn/ylyjs/gzdt/202408/42f43b5f0c4c4ebe90c78ee127959b92.shtml,平替方案里唯一必须去医院的环节，压缩到低频
+rhythm,心律,房颤、早搏,12导联/动态心电,手表ECG/PPG提示,B,单导联、间歇采样，不确定图形多,https://pmc.ncbi.nlm.nih.gov/articles/PMC12823594/pdf/41746_2025_Article_2238.pdf,只做提示
+spo2,氧合,SpO2,血气分析/医用血氧仪,指夹血氧仪,B,受末梢灌注与指甲油影响,,指夹血氧仪读数受末梢灌注与指甲油影响；未找到可引用的独立验证研究，来源留空
+body,体格,体重、BMI、腰围,测量,体脂秤+软尺,A,,,体重、BMI、腰围可直接测量；体脂率为生物电阻抗估算，无独立验证来源，故留空
