@@ -1,22 +1,51 @@
 url,status_code,result,referenced_by,checked_at,error
-http://hncis.wsjkw.henan.gov.cn/fuke/upload/files/2024/12/3747e0d2b7ee975d.pdf,200,ok,analytes:hpv;kits:hpv-self,2026-12-18T10:47:17Z,
-http://www.jswssygl.org/js/pdf/web/viewer.aspx?file_no=202601126,200,ok,risk_denominators:inpatient-mortality-3a,2026-12-18T10:47:17Z,
-http://zggrkzzz.ijournals.cn/zggrkzzz/article/abstract/20251105,200,ok,risk_denominators:hai-prevalence;risk_denominators:hai-icu,2026-12-18T10:47:17Z,
-https://hbp-office.nccd.org.cn/files/%E5%9B%BD%E5%AE%B6%E5%9F%BA%E5%B1%82%E9%AB%98%E8%A1%80%E5%8E%8B%E9%98%B2%E6%B2%BB%E7%AE%A1%E7%90%86%E6%8C%87%E5%8D%972025%E7%89%88.pdf,200,ok,analytes:bp;devices:bp-arm,2026-12-18T10:47:17Z,
-https://journals.sagepub.com/doi/10.1177/0004563221992393,403,warn,analytes:lipid;kits:lipid-meter,2026-12-18T10:47:17Z,Forbidden
-https://lcxy.whuhzzs.com/data/article/lcxy/preview/pdf/lcxyxzz-39-6-476.pdf,200,ok,analytes:uric-acid;kits:ua-meter,2026-12-18T10:47:17Z,
-https://m.vmall.com/product/10086771580154.html,302,warn,devices:bp-watch,2026-12-18T10:47:17Z,"The HTTP server returned a redirect error that would lead to an infinite loop.
+http://hncis.wsjkw.henan.gov.cn/fuke/upload/files/2024/12/3747e0d2b7ee975d.pdf,,unknown,analytes:hpv;cancer-early:cervical;kits:hpv-self,2026-12-21T10:29:19Z,timed out
+http://www.cjco.cn/cn/article/pdf/preview/10.12354/j.issn.1000-8179.2026.20251207.pdf,200,ok,cancer-early:lung;cancer-early:colorectal;cancer-early:liver;cancer-early:breast-female;cancer-early:esophagus;cancer-early:prostate;cancer-early:pancreas;cancer-early:brain,2026-12-21T10:29:19Z,
+http://www.jswssygl.org/js/pdf/web/viewer.aspx?file_no=202601126,200,ok,risk_denominators:inpatient-mortality-3a,2026-12-21T10:29:19Z,
+http://zggrkzzz.ijournals.cn/zggrkzzz/article/abstract/20251105,200,ok,risk_denominators:hai-prevalence;risk_denominators:hai-icu,2026-12-21T10:29:19Z,
+https://academic.oup.com/eurheartj/article/46/20/1907/8086921?searchresult=1,403,warn,risk_denominators:global-ihd-deaths,2026-12-21T10:29:19Z,Forbidden
+https://acsjournals.onlinelibrary.wiley.com/doi/full/10.3322/caac.21834,403,warn,global-cancer:lung;global-cancer:breast-female;global-cancer:colorectal;global-cancer:prostate;global-cancer:stomach;global-cancer:liver;global-cancer:cervical;global-cancer:all,2026-12-21T10:29:19Z,Forbidden
+https://apps.who.int/gb/ebwha/pdf_files/WHA78/A78_7-ch.pdf,200,ok,risk_denominators:global-deaths;risk_denominators:global-top10-share,2026-12-21T10:29:19Z,
+https://bmcpublichealth.biomedcentral.com/articles/10.1186/s12889-025-21851-z,200,ok,global-chronic:ckd,2026-12-21T10:29:19Z,
+https://cdc.gov/nchs/nvss/deaths.htm,403,warn,risk_denominators:us2024-deaths;risk_denominators:us2024-top10-share,2026-12-21T10:29:19Z,Forbidden
+https://eprints.whiterose.ac.uk/id/eprint/236499/1/1-s2.0-S0140673625019178-main.pdf,200,ok,risk_denominators:gbd2023-deaths;risk_denominators:gbd2023-mean-age-death,2026-12-21T10:29:19Z,
+https://hbp-office.nccd.org.cn/files/%E5%9B%BD%E5%AE%B6%E5%9F%BA%E5%B1%82%E9%AB%98%E8%A1%80%E5%8E%8B%E9%98%B2%E6%B2%BB%E7%AE%A1%E7%90%86%E6%8C%87%E5%8D%972025%E7%89%88.pdf,200,ok,analytes:bp;chronic-monitor:htn;devices:bp-arm,2026-12-21T10:29:19Z,
+https://international-diabetes-federation.s3.eu-west-1.amazonaws.com/media/uploads/2026/05/WHA79-Recommendation-on-Reducing-the-burden-of-stroke-Agenda-Item-9.pdf,200,ok,risk_denominators:global-stroke-lmic-share,2026-12-21T10:29:19Z,
+https://japan-who.or.jp/factsheets/factsheets_type/the-top-10-causes-of-death/,200,ok,risk_denominators:global-covid-deaths;risk_denominators:global-lri-deaths;risk_denominators:global-lung-cancer-deaths,2026-12-21T10:29:19Z,
+https://jogh.org/wp-content/uploads/2025/12/jogh-15-04291n.pdf,200,ok,global-chronic:hf;global-chronic:chd,2026-12-21T10:29:19Z,
+https://journals.sagepub.com/doi/10.1177/0004563221992393,403,warn,analytes:lipid;kits:lipid-meter,2026-12-21T10:29:19Z,Forbidden
+https://lcxy.whuhzzs.com/data/article/lcxy/preview/pdf/lcxyxzz-39-6-476.pdf,200,ok,analytes:uric-acid;chronic-monitor:gout;kits:ua-meter,2026-12-21T10:29:19Z,
+https://m.vmall.com/product/10086771580154.html,302,warn,devices:bp-watch,2026-12-21T10:29:19Z,"The HTTP server returned a redirect error that would lead to an infinite loop.
 The last 30x error message was:
 Moved Temporarily"
-https://onlinelibrary.wiley.com/doi/10.1111/jdi.70359,403,warn,analytes:glucose;kits:hba1c-dbs,2026-12-18T10:47:17Z,Forbidden
-https://pmc.ncbi.nlm.nih.gov/articles/PMC12780754/pdf/cjcr-37-6-912.pdf,200,ok,risk_denominators:cancer-new-cases;risk_denominators:cancer-deaths;risk_denominators:lung-inc;risk_denominators:lung-death;risk_denominators:crc-inc;risk_denominators:thyroid-inc;risk_denominators:liver-inc;risk_denominators:stomach-inc,2026-12-18T10:47:17Z,
-https://pmc.ncbi.nlm.nih.gov/articles/PMC12823594/pdf/41746_2025_Article_2238.pdf,200,ok,analytes:rhythm;devices:watch-ecg,2026-12-18T10:47:17Z,
-https://pmc.ncbi.nlm.nih.gov/articles/PMC6595368/pdf/JCLA-33-e22870.pdf,200,ok,analytes:urinalysis;kits:urine-dip-10,2026-12-18T10:47:17Z,
-https://wsjkw.sh.gov.cn/tjsj2/20240531/970af7b12b274c29ab7d5b7bb693c5e5.html,,unknown,risk_denominators:death-share-circulatory;risk_denominators:death-share-cancer;risk_denominators:death-share-respiratory;risk_denominators:death-share-endocrine;risk_denominators:death-share-injury,2026-12-18T10:47:17Z,RemoteDisconnected: Remote end closed connection without response
-https://www.nhc.gov.cn/guihuaxxs/c100133/202512/f1c3a3c617484a27a1a26a468afbaeee/files/2024%E5%B9%B4%E6%88%91%E5%9B%BD%E5%8D%AB%E7%94%9F%E5%81%A5%E5%BA%B7%E4%BA%8B%E4%B8%9A%E5%8F%91%E5%B1%95%E7%BB%9F%E8%AE%A1%E5%85%AC%E6%8A%A5-20251201161542231.pdf,200,ok,risk_denominators:admissions;risk_denominators:inpatient-cost,2026-12-18T10:47:17Z,
-https://www.nhc.gov.cn/ylyjs/gzdt/202408/42f43b5f0c4c4ebe90c78ee127959b92.shtml,412,warn,analytes:fit;analytes:imaging;kits:fit-1,2026-12-18T10:47:17Z,Precondition Failed
-https://www.nhc.gov.cn/yzygj/c100067/202503/5afa3c26abf6461ba02bf0f3997d821e.shtml,412,warn,risk_denominators:postop-complication-3a;risk_denominators:ssi-class1;risk_denominators:low-risk-mortality,2026-12-18T10:47:17Z,Precondition Failed
-https://www.qk.sjtu.edu.cn/jdcp/fileup/1671-2870/PDF/1752188766825-161598629.pdf,502,warn,risk_denominators:cancer-asmr-inc;risk_denominators:cancer-asmr-mort;risk_denominators:cancer-cum-inc-74;risk_denominators:cancer-cum-mort-74,2026-12-18T10:47:17Z,Bad Gateway
-https://www.sinocare.com/uploadfiles/20211129/2021112914174700508.pdf,200,ok,kits:glu-strip,2026-12-18T10:47:17Z,
-https://www.thelancet.com/pdfs/journals/landia/PIIS2213-8587(21)00083-8.pdf,403,warn,risk_denominators:thyroid-overdiag-female;risk_denominators:thyroid-overdiag-male,2026-12-18T10:47:17Z,Forbidden
-https://xuebao.jlu.edu.cn/yxb/CN/article/downloadArticleFile.do?attachType=PDF&id=5232,,unknown,analytes:hpylori;kits:hp-sat,2026-12-18T10:47:17Z,timed out
+https://onlinelibrary.wiley.com/doi/10.1111/jdi.70359,403,warn,analytes:glucose;chronic-monitor:t2dm;kits:hba1c-dbs,2026-12-21T10:29:19Z,Forbidden
+https://pdfs.semanticscholar.org/5e3a/17088a8d6d89ca64d9d44085d386a6d597d2.pdf,200,ok,global-chronic:ibd,2026-12-21T10:29:19Z,
+https://pmc.ncbi.nlm.nih.gov/articles/PMC10752444/,200,ok,chronic-monitor:hf;chronic-monitor:htn;chronic-monitor:t2dm;chronic-monitor:af;chronic-monitor:chd,2026-12-21T10:29:19Z,
+https://pmc.ncbi.nlm.nih.gov/articles/PMC12780754/pdf/cjcr-37-6-912.pdf,200,ok,risk_denominators:cancer-new-cases;risk_denominators:cancer-deaths;risk_denominators:lung-inc;risk_denominators:lung-death;risk_denominators:crc-inc;risk_denominators:thyroid-inc;risk_denominators:liver-inc;risk_denominators:stomach-inc,2026-12-21T10:29:19Z,
+https://pmc.ncbi.nlm.nih.gov/articles/PMC12823594/pdf/41746_2025_Article_2238.pdf,200,ok,analytes:rhythm;chronic-monitor:af;devices:watch-ecg,2026-12-21T10:29:19Z,
+https://pmc.ncbi.nlm.nih.gov/articles/PMC6595368/pdf/JCLA-33-e22870.pdf,200,ok,analytes:urinalysis;cancer-early:bladder;chronic-monitor:ckd;kits:urine-dip-10,2026-12-21T10:29:19Z,
+https://stacks.cdc.gov/view/cdc/252465/cdc_252465_DS1.pdf,403,warn,risk_denominators:us2024-heart;risk_denominators:us2024-cancer,2026-12-21T10:29:19Z,Forbidden
+https://wjw.beijing.gov.cn/bmfw_20143/jkzs/jksh/202611/t20261126_4958625.html,200,ok,chronic-monitor:hf,2026-12-21T10:29:19Z,
+https://wsjkw.sh.gov.cn/tjsj2/20240531/970af7b12b274c29ab7d5b7bb693c5e5.html,,unknown,risk_denominators:death-share-circulatory;risk_denominators:death-share-cancer;risk_denominators:death-share-respiratory;risk_denominators:death-share-endocrine;risk_denominators:death-share-injury,2026-12-21T10:29:19Z,RemoteDisconnected: Remote end closed connection without response
+https://www.frontiersin.org/journals/cardiovascular-medicine/articles/10.3389/fcvm.2025.1585980/fulltext,404,fail,global-chronic:af,2026-12-21T10:29:19Z,Path not found
+https://www.govinfo.gov/content/pkg/GOVPUB-HE20_6200-PURL-gpo252909/pdf/GOVPUB-HE20_6200-PURL-gpo252909.pdf,200,ok,risk_denominators:us2024-asmr;risk_denominators:us2024-life,2026-12-21T10:29:19Z,
+https://www.healthdata.org/news-events/newsroom/news-releases/life-expectancy-increased-world-addressed-major-killers,200,ok,risk_denominators:global-asmr-ihd;risk_denominators:global-asmr-covid;risk_denominators:global-asmr-stroke;risk_denominators:global-asmr-copd;risk_denominators:global-asmr-covid-other;risk_denominators:global-asmr-neonatal;risk_denominators:global-asmr-lri;risk_denominators:global-asmr-dementia;risk,2026-12-21T10:29:19Z,
+https://www.mhlw.go.jp/toukei/saikin/hw/life/life23/index.html,200,ok,risk_denominators:jp2023-life-male;risk_denominators:jp2023-life-female,2026-12-21T10:29:19Z,
+https://www.nccd.org.cn/Sites/Uploaded/File/2025/12/%E4%B8%AD%E5%9B%BD%E5%BF%83%E8%A1%80%E7%AE%A1%E5%81%A5%E5%BA%B7%E4%B8%8E%E7%96%BE%E7%97%85%E6%8A%A5%E5%91%8A2024.pdf,200,ok,risk_denominators:cn2021-cvd-share-rural;risk_denominators:cn2021-cvd-share-urban,2026-12-21T10:29:19Z,
+https://www.nhc.gov.cn/guihuaxxs/c100133/202512/f1c3a3c617484a27a1a26a468afbaeee/files/2024%E5%B9%B4%E6%88%91%E5%9B%BD%E5%8D%AB%E7%94%9F%E5%81%A5%E5%BA%B7%E4%BA%8B%E4%B8%9A%E5%8F%91%E5%B1%95%E7%BB%9F%E8%AE%A1%E5%85%AC%E6%8A%A5-20251201161542231.pdf,200,ok,risk_denominators:admissions;risk_denominators:inpatient-cost,2026-12-21T10:29:19Z,
+https://www.nhc.gov.cn/ylyjs/gzdt/202408/42f43b5f0c4c4ebe90c78ee127959b92.shtml,412,warn,analytes:fit;analytes:imaging;kits:fit-1,2026-12-21T10:29:19Z,Precondition Failed
+https://www.nhc.gov.cn/yzygj/c100067/202503/5afa3c26abf6461ba02bf0f3997d821e.shtml,412,warn,risk_denominators:postop-complication-3a;risk_denominators:ssi-class1;risk_denominators:low-risk-mortality,2026-12-21T10:29:19Z,Precondition Failed
+https://www.qk.sjtu.edu.cn/jdcp/fileup/1671-2870/PDF/1752188766825-161598629.pdf,502,warn,risk_denominators:cancer-asmr-inc;risk_denominators:cancer-asmr-mort;risk_denominators:cancer-cum-inc-74;risk_denominators:cancer-cum-mort-74,2026-12-21T10:29:19Z,Bad Gateway
+https://www.sinocare.com/uploadfiles/20211129/2021112914174700508.pdf,200,ok,kits:glu-strip,2026-12-21T10:29:19Z,
+https://www.stats.gov.cn/sj/sjjd/202409/t20240925_1956696.html,200,ok,risk_denominators:cn2023-life;risk_denominators:cn2022-premature-ncd,2026-12-21T10:29:19Z,
+https://www.thelancet.com/journals/lanres/article/PIIS2213-2600(19)30198-5/fulltext,403,warn,global-chronic:osa,2026-12-21T10:29:19Z,Forbidden
+https://www.thelancet.com/journals/lanrhe/article/PIIS2665-9913(24)00117-6/fulltext,403,warn,global-chronic:gout,2026-12-21T10:29:19Z,Forbidden
+https://www.thelancet.com/pdfs/journals/lancet/PIIS0140-6736(25)01330-3.pdf,403,warn,risk_denominators:gbd2023-under5;risk_denominators:gbd2023-life-female;risk_denominators:gbd2023-life-male,2026-12-21T10:29:19Z,Forbidden
+https://www.thelancet.com/pdfs/journals/landia/PIIS2213-8587(21)00083-8.pdf,403,warn,cancer-early:thyroid;risk_denominators:thyroid-overdiag-female;risk_denominators:thyroid-overdiag-male,2026-12-21T10:29:19Z,Forbidden
+https://www.who.int/news-room/fact-sheets/detail/chronic-obstructive-pulmonary-disease-(copd),200,ok,global-chronic:copd,2026-12-21T10:29:19Z,
+https://www.who.int/news-room/fact-sheets/detail/iodine-deficiency,404,fail,global-chronic:hypothyroid,2026-12-21T10:29:19Z,Not Found
+https://www.who.int/zh/news-room/fact-sheets/detail/depression,200,ok,global-chronic:depression,2026-12-21T10:29:19Z,
+https://www.who.int/zh/news-room/fact-sheets/detail/diabetes,200,ok,global-chronic:t2dm,2026-12-21T10:29:19Z,
+https://www.who.int/zh/news-room/fact-sheets/detail/noncommunicable-diseases,200,ok,risk_denominators:global-ncd-deaths;risk_denominators:global-ncd-share;risk_denominators:global-cvd-deaths;risk_denominators:global-cancer-deaths;risk_denominators:global-resp-deaths;risk_denominators:global-diabetes-deaths;risk_denominators:global-ncd-lmic-share;risk_denominators:global-premature-l,2026-12-21T10:29:19Z,
+https://www.who.int/zh/news/item/19-09-2023-first-who-report-details-devastating-impact-of-hypertension-and-ways-to-stop-it,200,ok,global-chronic:htn,2026-12-21T10:29:19Z,
+https://xuebao.jlu.edu.cn/yxb/CN/article/downloadArticleFile.do?attachType=PDF&id=5232,200,ok,analytes:hpylori;cancer-early:stomach;kits:hp-sat,2026-12-21T10:29:19Z,
